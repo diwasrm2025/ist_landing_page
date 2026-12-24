@@ -1,0 +1,11 @@
+﻿.india .map-institutions { min-width:0; color:#fff; }
+.map-institutions-heading .editorial-label { color:var(--gold2); margin-bottom:8px; }
+.map-institutions-heading h3 { font-size:var(--text-h3); line-height:1.2; color:#fff; }
+.map-institutions-heading p { color:#d5e0f4; font-size:var(--text-small); margin-top:10px; }
+.map-city-controls { display:flex; flex-wrap:wrap; gap:10px; margin:20px 0 12px; }
+.map-city-controls button { min-height:44px; padding:10px 22px; border:1px solid #ffffff50; border-radius:30px; color:#fff; background:transparent; font:600 var(--text-small) Inter,Arial,sans-serif; cursor:pointer; }
+.map-city-controls button[aria-pressed=true] { color:var(--ink); background:var(--gold2); border-color:var(--gold2); }
+.map-institution-status { color:#d5e0f4; font-size:var(--text-caption); margin-bottom:14px; }
+.map-institution-list { overflow-y:auto; overscroll-behavior-y:contain; scrollbar-width:thin; scrollbar-color:#b2bfdc transparent; }
+.map-institution-card-copy { min-width:0; }
+.map-institutions :is(button,a,.map-institution-list):focus-visible { outline:3px solid var(--gold2); outline-offset:3px; }

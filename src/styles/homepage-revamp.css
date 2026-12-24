@@ -1,0 +1,91 @@
+﻿/* Single-image heroes, shared inner-page layout, benefits and location discovery. */
+.hero-single-photo { margin:0; position:relative; width:100%; height:100%; overflow:hidden; border-radius:24px; }
+.hero-single-photo img { display:block; width:100%; height:100%; object-fit:cover; object-position:center; }
+.hero-single-photo::after { content:''; position:absolute; inset:0; pointer-events:none; background:linear-gradient(270deg,#06173755,transparent 55%); }
+.hero-layout--cinematic .hero-single-photo { border-radius:0; }
+.hero-layout--cinematic .hero-single-photo::after { background:linear-gradient(0deg,#0a2559fa 0%,#0a2559d9 25%,#0a25595c 55%,#0a255918),linear-gradient(90deg,#0a255935,transparent 80%); }
+.hero-layout--cinematic .hero-single-photo img { object-position:center 24%; }
+.reference-page .premium-home-hero { height:88svh; min-height:680px; max-height:880px; padding:0; }
+.hero.premium-home-hero .hero-outline { top:115px; }
+/***** One hero structure for every inner page. *****/
+.interior-page .hero-layout--standard { padding:145px 0 75px; background:radial-gradient(ellipse at 90% 0,#e7edf7,transparent 65%),#f7f8fb; color:var(--ink); }
+.hero-layout--standard .interior-hero-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center; gap:64px; }
+.hero-layout--standard .interior-hero-copy { grid-column:1; grid-row:1; padding:0; }
+.hero-layout--standard .interior-hero-visual { grid-column:2; grid-row:1; width:100%; height:520px; margin:0 0 48px; }
+.hero-layout--standard .hero-single-photo { border-radius:24px; }
+.hero-layout--standard .hero-media-caption { background:#071d43ec; color:#fff; left:20px; right:20px; bottom:20px; }
+.hero-layout--standard .hero-photo-credit { left:0; bottom:-44px; font-size:var(--text-caption); }
+.hero-layout--standard .hero-outline { top:25px; right:16px; font-size:clamp(48px,4.7vw,64px); }
+.hero-layout--standard .interior-hero-copy > p { max-width:48ch; }
+/***** Taller, wider map aligned to the full text-only institution panel. *****/
+:is(#campuses,#map) .india { grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); align-items:stretch; gap:40px; }
+:is(#campuses,#map) .map-stage { height:780px; min-width:0; display:grid; grid-template-rows:auto minmax(0,1fr); align-items:start; }
+:is(#campuses,#map) .map-stage > button { justify-self:start; }
+:is(#campuses,#map) .map-stage > svg { width:100%; height:100%; min-height:0; margin:12px 0 0; }
+:is(#campuses,#map) .map-institutions { display:flex; flex-direction:column; height:780px; min-width:0; }
+:is(#campuses,#map) .map-institutions-heading h3 { font-size:var(--text-h3); }
+:is(#campuses,#map) .map-institutions-heading p { margin-top:10px; font-size:var(--text-small); }
+:is(#campuses,#map) .map-city-controls { margin:20px 0 12px; }
+:is(#campuses,#map) .map-city-controls button { min-width:105px; font-size:var(--text-small); }
+:is(#campuses,#map) .map-institution-list { display:grid; grid-auto-rows:min-content; align-content:start; flex:1; min-height:0; max-height:none; gap:14px; padding:4px 10px 4px 4px; }
+:is(#campuses,#map) .map-institution-card { display:block; padding:22px; border:1px solid #ffffff30; border-radius:18px; background:linear-gradient(120deg,#ffffff0d,#ffffff05); }
+:is(#campuses,#map) .map-institution-card-copy { display:block; }
+:is(#campuses,#map) .map-institution-card h4 { margin:0 0 18px; color:#fff; font:600 18px/1.45 var(--font-heading); text-wrap:pretty; }
+:is(#campuses,#map) .map-institution-actions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+:is(#campuses,#map) .map-institution-actions > a { width:100%; height:44px; min-height:44px; min-width:0; margin:0; padding:10px 14px; border:1px solid #ffffff55; border-radius:10px; display:flex; align-items:center; justify-content:center; gap:8px; font:600 var(--text-small)/1.4 var(--font-body); text-align:center; }
+:is(#campuses,#map) .map-institution-actions > a:first-child { background:#ffffff08; color:#fff; }
+:is(#campuses,#map) .map-institution-actions > a:last-child { border-color:transparent; }
+:is(#campuses,#map) .map-institution-actions .btn svg { width:15px; height:15px; margin:0; }
+:is(#campuses,#map) .map-institution-actions .btn path { fill:none; stroke:currentColor; stroke-width:1.7; }
+@media(prefers-reduced-motion:no-preference) {
+ .hero-single-photo img { animation:revamp-photo-enter 1.3s var(--ease) both; }
+ .hero-layout--standard .interior-hero-copy > :is(h1,p,.interior-hero-actions) { animation:premium-text-in .8s var(--ease) both; }
+ .hero-layout--standard .interior-hero-copy > p { animation-delay:.12s; }
+ .hero-layout--standard .interior-hero-actions { animation-delay:.22s; }
+ .experience-card.in .experience-card-photo img { animation:revamp-photo-enter 1s var(--ease) both; animation-delay:calc(var(--i,0)*100ms); }
+ .shared-header .institution-links:not([hidden]) { animation:revamp-menu-enter .22s var(--ease) both; }
+ .shared-header #menu.open { animation:revamp-menu-enter .25s var(--ease) both; }
+ .section-navigation-links a { transition:background .25s,color .25s,border-color .25s; }
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+ :is(#campuses,#map) .map-institution-card { transition:background .25s,border-color .25s; }
+ :is(#campuses,#map) .map-institution-card:hover { background:#ffffff14; border-color:#ffffff70; }
+ :is(#campuses,#map) .map-institution-actions > a:first-child { transition:background .2s; }
+ :is(#campuses,#map) .map-institution-actions > a:first-child:hover { background:#ffffff20; }
+}
+@keyframes revamp-photo-enter { from { opacity:.45; transform:scale(1.055); } to { opacity:1; transform:none; } }
+@keyframes revamp-menu-enter { from { opacity:0; translate:0 -7px; } to { opacity:1; translate:0 0; } }
+@media(max-width:1080px) {
+ .hero-layout--standard .interior-hero-grid { gap:36px; }
+ :is(#campuses,#map) .india { gap:28px; }
+}
+@media(max-width:860px) {
+ .interior-page .hero-layout--standard { padding:130px 0 50px; }
+ .hero-layout--standard .interior-hero-grid { grid-template-columns:1fr; gap:36px; }
+ .hero-layout--standard .interior-hero-copy,.hero-layout--standard .interior-hero-visual { grid-column:1; grid-row:auto; }
+ .hero-layout--standard .interior-hero-visual { height:440px; margin-bottom:48px; }
+ :is(#campuses,#map) .india { grid-template-columns:1fr; gap:36px; }
+ :is(#campuses,#map) .map-stage { height:620px; }
+ :is(#campuses,#map) .map-institutions { height:760px; }
+}
+@media(max-width:560px) {
+ .reference-page .premium-home-hero { min-height:800px; height:92svh; max-height:none; padding-top:110px; }
+ .hero-layout--standard .interior-hero-visual { height:370px; }
+ .hero-layout--standard .hero-outline { font-size:44px; }
+ .hero-layout--standard .hero-media-caption { left:12px; right:12px; bottom:14px; padding:12px; }
+ .hero-layout--standard .hero-photo-credit { font-size:12px; }
+ .benefits-heading-mark { display:none; }
+ :is(#campuses,#map) .map-stage { height:510px; }
+ :is(#campuses,#map) .map-institutions { height:720px; }
+ :is(#campuses,#map) .map-institution-card { padding:18px; }
+ :is(#campuses,#map) .map-institution-actions { gap:10px; }
+ :is(#campuses,#map) .map-institution-actions > a { padding:10px; }
+ :is(#campuses,#map) .map-institution-card h4 { font-size:17px; }
+}
+@media(prefers-reduced-motion:reduce) {
+ .hero-single-photo img,.hero-layout--standard .interior-hero-copy > *, .experience-card-photo img,.shared-header .institution-links,.shared-header #menu.open { animation:none!important; transform:none; }
+}
+:is(#campuses,#map) .map-institution-actions .btn svg { min-height:0; flex:none; }
+:is(#campuses,#map) .map-institution-actions .institution-website::before { display:none; }
+:is(#campuses,#map) .map-stage { row-gap:12px; }
+:is(#campuses,#map) .map-stage > svg { margin:0; }

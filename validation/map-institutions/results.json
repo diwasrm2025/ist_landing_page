@@ -1,0 +1,47 @@
+[
+  {
+    "route": "/",
+    "width": 1440,
+    "passed": true
+  },
+  {
+    "route": "/national",
+    "width": 1440,
+    "passed": true
+  },
+  {
+    "route": "/international",
+    "width": 1440,
+    "passed": true
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "passed": true
+  },
+  {
+    "route": "/national",
+    "width": 390,
+    "passed": true
+  },
+  {
+    "route": "/international",
+    "width": 390,
+    "passed": true
+  },
+  {
+    "route": "/",
+    "width": 320,
+    "passed": true
+  },
+  {
+    "route": "/national",
+    "width": 320,
+    "passed": true
+  },
+  {
+    "route": "/international",
+    "width": 320,
+    "passed": true
+  }
+]

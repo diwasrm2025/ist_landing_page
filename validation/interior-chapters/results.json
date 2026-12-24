@@ -1,0 +1,103 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "route": "/national",
+      "gallery": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "route": "/international",
+      "gallery": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "route": "/trichy",
+      "gallery": false,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "route": "/chennai",
+      "gallery": false,
+      "passed": true
+    },
+    {
+      "width": 860,
+      "route": "/national",
+      "gallery": true,
+      "passed": true
+    },
+    {
+      "width": 860,
+      "route": "/international",
+      "gallery": true,
+      "passed": true
+    },
+    {
+      "width": 860,
+      "route": "/trichy",
+      "gallery": false,
+      "passed": true
+    },
+    {
+      "width": 860,
+      "route": "/chennai",
+      "gallery": false,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "route": "/national",
+      "gallery": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "route": "/international",
+      "gallery": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "route": "/trichy",
+      "gallery": false,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "route": "/chennai",
+      "gallery": false,
+      "passed": true
+    },
+    {
+      "width": 320,
+      "route": "/national",
+      "gallery": true,
+      "passed": true
+    },
+    {
+      "width": 320,
+      "route": "/international",
+      "gallery": true,
+      "passed": true
+    },
+    {
+      "width": 320,
+      "route": "/trichy",
+      "gallery": false,
+      "passed": true
+    },
+    {
+      "width": 320,
+      "route": "/chennai",
+      "gallery": false,
+      "passed": true
+    }
+  ],
+  "motion": true,
+  "pauseResume": true,
+  "runtimeErrors": 0
+}

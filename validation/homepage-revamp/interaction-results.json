@@ -1,0 +1,53 @@
+{
+  "results": [
+    {
+      "path": "/national",
+      "width": 1440,
+      "courseEligibility": true,
+      "applicationSteps": true,
+      "checklist": true,
+      "modals": true,
+      "gallery": true,
+      "cities": true,
+      "reducedMotion": true
+    },
+    {
+      "path": "/international",
+      "width": 1440,
+      "courseEligibility": true,
+      "applicationSteps": true,
+      "checklist": true,
+      "modals": true,
+      "gallery": true,
+      "cities": true,
+      "reducedMotion": true
+    },
+    {
+      "path": "/national",
+      "width": 390,
+      "courseEligibility": true,
+      "applicationSteps": true,
+      "checklist": true,
+      "modals": true,
+      "gallery": true,
+      "cities": true,
+      "reducedMotion": true
+    },
+    {
+      "path": "/international",
+      "width": 390,
+      "courseEligibility": true,
+      "applicationSteps": true,
+      "checklist": true,
+      "modals": true,
+      "gallery": true,
+      "cities": true,
+      "reducedMotion": true
+    }
+  ],
+  "normalMotion": true,
+  "autoplay": true,
+  "dropdownAnimation": true,
+  "liveReducedMotion": true,
+  "runtimeErrors": []
+}

@@ -1,0 +1,26 @@
+{
+  "http": [
+    {
+      "route": "/",
+      "status": 200
+    },
+    {
+      "route": "/national",
+      "status": 200
+    },
+    {
+      "route": "/international",
+      "status": 200
+    },
+    {
+      "route": "/trichy",
+      "status": 200
+    },
+    {
+      "route": "/chennai",
+      "status": 200
+    }
+  ],
+  "devBrowserRoutes": 8,
+  "runtimeErrors": []
+}

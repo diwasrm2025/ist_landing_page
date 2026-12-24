@@ -1,0 +1,93 @@
+/* Isolated to the two admission-page application guides. */
+.interior-page #process.how-to-apply { padding-block: 96px; background: #091f48; }
+.interior-page #process.how-to-apply::before { opacity: .04; }
+.how-to-apply .editorial-label { color: #f1cf62; }
+.how-to-apply .interior-heading h2 { color: #fff; }
+.how-to-apply .interior-heading-copy p { color: #c5d2e9; }
+.application-journey { display: grid; grid-template-columns: .85fr 1.35fr; gap: 30px; align-items: stretch; }
+.application-autoplay-controls { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px; margin:-12px 0 18px; color:#c5d2e9; font-size: var(--text-caption); }
+.application-autoplay-controls button { min-height:40px; padding:10px 16px; border:1px solid #ffffff40; border-radius:30px; background:#ffffff0a; color:#ffe18a; font: 600 var(--text-caption) Inter,Arial,sans-serif; cursor:pointer; }
+.application-autoplay-controls button:disabled { opacity:.65; cursor:default; }
+.application-auto-bar { height:3px; margin-bottom:25px; overflow:hidden; border-radius:5px; background:#ffffff20; }
+.application-auto-bar > i { display:block; width:100%; height:100%; transform-origin:left; background:#ffdf78; animation:application-countdown 8s linear both; }
+@keyframes application-countdown { from { transform:scaleX(0); } to { transform:scaleX(1); } }
+.application-step-list { display: flex; flex-direction: column; gap: 10px; }
+.application-step-list > button { position: relative; display: flex; align-items: center; gap: 18px; flex: 1; min-height: 84px; width: 100%; padding: 18px 22px; border: 1px solid #ffffff1f; border-radius: 16px; background: #ffffff05; color: #e2e9f6; text-align: left; cursor: pointer; font: inherit; transition: background .25s, border-color .25s, color .25s; }
+.application-step-list > button:hover { background: #ffffff0c; border-color: #ffffff50; }
+.application-step-list > button[aria-selected=true] { background: #ffdf78; border-color: #ffdf78; color: #102856; }
+.application-step-number { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border: 1px solid #ffffff30; border-radius: 50%; font-size: 13px; font-weight: 600; }
+.application-step-list > button[aria-selected=true] .application-step-number { background: var(--ink); border-color: var(--ink); color: #ffe18a; }
+.application-step-name { flex: 1; min-width: 0; }
+.application-step-name small { display: block; margin-bottom: 4px; opacity: .72; font-size: var(--text-caption); line-height: 1.5; text-transform: uppercase; letter-spacing: 1.4px; }
+.application-step-name > span { display: block; font-family: var(--h); font-size: 19px; line-height: 1.25; font-weight: 600; }
+.application-step-list > button > .interior-arrow { width: 19px; opacity: .5; }
+.application-step-list > button[aria-selected=true] > .interior-arrow { opacity: 1; }
+.application-detail-stage { min-width: 0; overflow: hidden; border-radius: 24px; background: #fff; color: var(--ink); display: flex; flex-direction: column; }
+.application-photo-banner { position: relative; height: 205px; background: var(--ink); overflow: hidden; }
+.application-photo-banner > img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
+.application-photo-banner::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg,#071b44ea, #071b4450 65%, transparent); }
+.application-photo-banner > div { position: absolute; z-index: 1; inset: 0; padding: 32px 36px; display: flex; flex-direction: column; justify-content: center; color: #fff; }
+.application-photo-banner > div > span { margin-bottom: 13px; color: #ffe18a; font-size: var(--text-caption); text-transform: uppercase; letter-spacing: 1.8px; }
+.application-photo-banner p { font: 600 28px/1.15 var(--h); letter-spacing: -.5px; }
+.application-detail-panel { padding: 28px 36px 0; display: flex; flex-direction: column; flex: 1; animation: application-panel-in .3s var(--ease); }
+.application-detail-top { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 10px; }
+.application-detail-top .editorial-label { margin: 0; color: #806401; font-size: var(--text-caption); }
+.application-step-count { flex: none; font: 600 26px/1 var(--h); letter-spacing: -1px; }
+.application-step-count > span { color: #8995ac; font-size: 14px; letter-spacing: 0; }
+.application-detail-panel h3 { margin: 10px 0 17px; color: var(--ink); font-size: 35px; line-height: 1.15; letter-spacing: -1px; }
+.application-detail-panel > p { max-width: 540px; min-height: 78px; margin-bottom: 26px; font-size: 14px; line-height: 1.85; color: var(--muted); }
+.application-action { align-self: start; margin-bottom: 30px; font-size: 13px; padding: 13px 22px; }
+.application-panel-navigation { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: auto; min-height: 75px; border-top: 1px solid #e2e7f1; }
+.application-panel-navigation > button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 5px 0; border: 0; color: var(--navy); background: none; font: 600 var(--text-caption) Inter,Arial,sans-serif; cursor: pointer; }
+.application-panel-navigation > button:disabled { color: #aab2c2; cursor: default; }
+.application-panel-navigation .interior-arrow { width: 17px; }
+.application-back-arrow { display: inline-flex; rotate: 180deg; }
+.application-panel-navigation > span { display: flex; align-items: center; gap: 5px; }
+.application-panel-navigation i { display: block; width: 5px; height: 5px; border-radius: 50%; background: #dce2ed; }
+.application-panel-navigation i.current { width: 17px; border-radius: 4px; background: var(--gold); }
+.application-help { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 7px; margin-top: 30px; color: #b9c8e0; font-size: var(--text-caption); }
+.application-help a { display: inline-flex; align-items: center; gap: 7px; color: #ffe18a; }
+.application-help .interior-arrow { width: 15px; }
+.application-step-list > button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.application-detail-panel:focus-visible { outline: 3px solid var(--gold); outline-offset: -5px; }
+@keyframes application-panel-in { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: none; } }
+@media(max-width:1080px) {
+  .interior-page #process.how-to-apply { padding-block: 80px; }
+  .application-journey { grid-template-columns: .9fr 1.2fr; gap: 22px; }
+  .application-step-list > button { padding: 16px; gap: 13px; }
+  .application-step-name > span { font-size: 17px; }
+  .application-detail-panel { padding-inline: 28px; }
+  .application-photo-banner > div { padding-inline: 28px; }
+}
+@media(max-width:860px) {
+  .interior-page #process.how-to-apply { padding-block: 70px; }
+  .application-journey { grid-template-columns: 1fr; gap: 24px; }
+  .application-step-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .application-step-list > button { min-height: 86px; }
+  .application-detail-panel > p { min-height: 0; }
+}
+@media(max-width:560px) {
+  .interior-page #process.how-to-apply { padding-block: 60px; }
+  .application-step-list { gap: 8px; }
+  .application-step-list > button { padding: 13px 10px; gap: 10px; min-height: 91px; border-radius: 13px; }
+  .application-step-number { width: 30px; height: 30px; font-size: var(--text-caption); }
+  .application-step-name small { font-size: var(--text-caption); letter-spacing: .8px; }
+  .application-step-name > span { font-size: 14px; line-height: 1.25; }
+  .application-step-list > button > .interior-arrow { display: none; }
+  .application-detail-stage { border-radius: 20px; }
+  .application-photo-banner { height: 180px; }
+  .application-photo-banner > div { padding: 24px; }
+  .application-photo-banner p { font-size: 25px; }
+  .application-detail-panel { padding: 24px 22px 0; }
+  .application-detail-top { gap: 12px; }
+  .application-detail-top .editorial-label { font-size: var(--text-caption); letter-spacing: 1.3px; }
+  .application-detail-panel h3 { font-size: 31px; margin-top: 15px; }
+  .application-detail-panel > p { font-size: 13px; }
+  .application-action { font-size: var(--text-caption); padding: 13px 18px; max-width: 100%; }
+  .application-panel-navigation { gap: 10px; min-height: 72px; }
+  .application-panel-navigation > button { font-size: var(--text-caption); gap: 4px; }
+  .application-panel-navigation > span { gap: 4px; }
+  .application-panel-navigation i { width: 4px; height: 4px; }
+  .application-panel-navigation i.current { width: 11px; }
+  .application-help { line-height: 1.8; font-size: var(--text-caption); }
+}

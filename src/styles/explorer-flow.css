@@ -1,0 +1,36 @@
+/* Shared programme and institution browsing flow; existing brand tokens retained. */
+.college-accordion { margin:0 0 18px; border:1px solid #dce3ef; border-radius:20px; background:#fff; overflow:clip; }
+.college-accordion > summary,.department-accordion > summary { display:flex; align-items:center; gap:18px; padding:24px; cursor:pointer; list-style:none; }
+.college-accordion > summary::-webkit-details-marker,.department-accordion > summary::-webkit-details-marker { display:none; }
+.college-accordion > summary { background:var(--ink); color:#fff; }
+.college-accordion summary > span:first-child { flex:1; min-width:0; }
+.college-accordion summary strong { display:block; font-size:20px; line-height:1.4; overflow-wrap:anywhere; }
+.accordion-eyebrow { display:block; font-size: var(--text-caption); letter-spacing:.12em; text-transform:uppercase; margin-bottom:6px; opacity:.75; }
+.accordion-count { font-size: var(--text-caption); white-space:nowrap; }
+.college-accordion summary::after { content:'+'; flex:none; font-size:26px; line-height:1; }
+.college-accordion[open] > summary::after,.department-accordion[open] > summary::after { content:'-'; }
+.college-departments { padding:12px 24px; }
+.department-accordion + .department-accordion { border-top:1px solid #e1e7f1; }
+.department-accordion > summary { padding:22px 0; color:var(--ink); }
+.department-accordion summary strong { font-size:16px; }
+.department-courses { display:grid; gap:12px; padding-bottom:24px; }
+.ist-course-explorer .department-courses .programme-result { padding:22px; border:1px solid #e1e7f1; border-radius:14px; background:var(--paper); box-shadow:none; min-height:0; }
+.ist-course-explorer .department-courses .programme-result h3 { font-size:19px; margin:10px 0 20px; }
+.course-row-actions { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; }
+.course-row-actions button { cursor:pointer; border:0; background:transparent; font:inherit; min-height:44px; }
+.institution-card-body { display:flex; flex-direction:column; flex:1; }
+.institution-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:auto; padding-top:24px; }
+.institution-actions .btn { flex:1; justify-content:center; }
+.college-accordion summary:focus-visible { outline:3px solid var(--gold); outline-offset:-4px; border-radius:10px; }
+@media(max-width:560px) {
+ .college-accordion > summary { padding:20px 16px; gap:12px; flex-wrap:wrap; }
+ .college-accordion summary strong { font-size:17px; }
+ .college-accordion > summary > span:first-child { flex-basis:70%; }
+ .college-departments { padding:0 16px; }
+ .department-accordion > summary { gap:10px; flex-wrap:wrap; }
+ .department-accordion summary strong { font-size:15px; }
+ .accordion-count { font-size: var(--text-caption); }
+ .ist-course-explorer .department-courses .programme-result { padding:18px; }
+ .course-row-actions .btn { width:100%; justify-content:center; }
+ .institution-actions { flex-direction:column; }
+}

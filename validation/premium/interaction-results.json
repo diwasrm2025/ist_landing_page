@@ -1,0 +1,100 @@
+{
+  "results": [
+    {
+      "route": "/national",
+      "width": 1440,
+      "stickyNav": true,
+      "programmeFilters": true,
+      "dialogFocus": true,
+      "steps": true,
+      "checklistDownload": true,
+      "faq": true,
+      "map": true,
+      "reducedMotion": true
+    },
+    {
+      "route": "/international",
+      "width": 1440,
+      "stickyNav": true,
+      "programmeFilters": true,
+      "dialogFocus": true,
+      "steps": true,
+      "checklistDownload": true,
+      "faq": true,
+      "map": true,
+      "reducedMotion": true
+    },
+    {
+      "route": "/trichy",
+      "width": 1440,
+      "institutionFilters": true,
+      "locationTabs": true,
+      "actions": true,
+      "gallery": true
+    },
+    {
+      "route": "/chennai",
+      "width": 1440,
+      "institutionFilters": true,
+      "locationTabs": true,
+      "actions": true,
+      "gallery": true
+    },
+    {
+      "width": 1440,
+      "header": true,
+      "deepLinks": true,
+      "notFound": true
+    },
+    {
+      "route": "/national",
+      "width": 390,
+      "stickyNav": true,
+      "programmeFilters": true,
+      "dialogFocus": true,
+      "steps": true,
+      "checklistDownload": true,
+      "faq": true,
+      "map": true,
+      "reducedMotion": true
+    },
+    {
+      "route": "/international",
+      "width": 390,
+      "stickyNav": true,
+      "programmeFilters": true,
+      "dialogFocus": true,
+      "steps": true,
+      "checklistDownload": true,
+      "faq": true,
+      "map": true,
+      "reducedMotion": true
+    },
+    {
+      "route": "/trichy",
+      "width": 390,
+      "institutionFilters": true,
+      "locationTabs": true,
+      "actions": true,
+      "gallery": true
+    },
+    {
+      "route": "/chennai",
+      "width": 390,
+      "institutionFilters": true,
+      "locationTabs": true,
+      "actions": true,
+      "gallery": true
+    },
+    {
+      "width": 390,
+      "header": true,
+      "deepLinks": true,
+      "notFound": true
+    }
+  ],
+  "normalMotion": true,
+  "autoplay": true,
+  "localAssetErrors": [],
+  "runtimeErrors": []
+}

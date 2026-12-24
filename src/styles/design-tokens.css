@@ -1,0 +1,8 @@
+﻿/* Shared scale: preserve the institutional palette and existing font families. */
+:root {
+ --font-body: Inter,Arial,sans-serif; --font-heading:'IBM Plex Sans',Inter,Arial,sans-serif;
+ --text-caption:.8125rem; --text-small:.875rem; --text-body:clamp(1rem,.96rem + .18vw,1.125rem); --text-lead:clamp(1.125rem,1rem + .4vw,1.375rem);
+ --text-h4:clamp(1.0625rem,1rem + .3vw,1.25rem); --text-h3:clamp(1.375rem,1.15rem + .65vw,1.875rem); --text-h2:clamp(2rem,1.4rem + 2.25vw,3.5rem); --text-h1:clamp(2.75rem,1.75rem + 3.5vw,5.75rem);
+ --space-section:clamp(4.5rem,3rem + 4vw,7.5rem); --space-card:clamp(1.25rem,1rem + 1vw,2rem); --radius-card:1.5rem;
+ --surface-soft:#f4f6fa; --line:#dce3ee; --shadow-soft:0 16px 48px #0a25590b; --motion-fast:220ms; --motion-reveal:700ms; --header-offset:96px;
+}

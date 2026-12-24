@@ -1,0 +1,1245 @@
+{
+  "results": [
+    {
+      "route": "/",
+      "width": 1440,
+      "height": 1100,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 748.796875,
+        "panelHeight": 748.796875
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [],
+      "galleryApplications": [],
+      "bodySize": 16
+    },
+    {
+      "route": "/national",
+      "width": 1440,
+      "height": 1100,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 748.796875,
+        "panelHeight": 748.796875
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 16
+    },
+    {
+      "route": "/international",
+      "width": 1440,
+      "height": 1100,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 748.796875,
+        "panelHeight": 748.796875
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 16
+    },
+    {
+      "route": "/trichy",
+      "width": 1440,
+      "height": 1100,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": null,
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 16
+    },
+    {
+      "route": "/chennai",
+      "width": 1440,
+      "height": 1100,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": null,
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "ramapuram-01",
+        "ramapuram-02",
+        "ramapuram-03",
+        "ramapuram-04",
+        "ramapuram-05",
+        "ramapuram-06",
+        "mambalam-01",
+        "mambalam-02"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 16
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "height": 1000,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 480,
+        "panelHeight": 690
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [],
+      "galleryApplications": [],
+      "bodySize": 16
+    },
+    {
+      "route": "/national",
+      "width": 390,
+      "height": 1000,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 480,
+        "panelHeight": 690
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 16
+    },
+    {
+      "route": "/international",
+      "width": 390,
+      "height": 1000,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 480,
+        "panelHeight": 690
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 16
+    },
+    {
+      "route": "/trichy",
+      "width": 390,
+      "height": 1000,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": null,
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 16
+    },
+    {
+      "route": "/chennai",
+      "width": 390,
+      "height": 1000,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": null,
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "ramapuram-01",
+        "ramapuram-02",
+        "ramapuram-03",
+        "ramapuram-04",
+        "ramapuram-05",
+        "ramapuram-06",
+        "mambalam-01",
+        "mambalam-02"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 16
+    },
+    {
+      "route": "/",
+      "width": 320,
+      "height": 1000,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 480,
+        "panelHeight": 690
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [],
+      "galleryApplications": [],
+      "bodySize": 16
+    },
+    {
+      "route": "/national",
+      "width": 320,
+      "height": 1000,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 480,
+        "panelHeight": 690
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 16
+    },
+    {
+      "route": "/international",
+      "width": 320,
+      "height": 1000,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 480,
+        "panelHeight": 690
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 16
+    },
+    {
+      "route": "/trichy",
+      "width": 320,
+      "height": 1000,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": null,
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 16
+    },
+    {
+      "route": "/chennai",
+      "width": 320,
+      "height": 1000,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": null,
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "ramapuram-01",
+        "ramapuram-02",
+        "ramapuram-03",
+        "ramapuram-04",
+        "ramapuram-05",
+        "ramapuram-06",
+        "mambalam-01",
+        "mambalam-02"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 16
+    },
+    {
+      "route": "/",
+      "width": 860,
+      "height": 1000,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 560,
+        "panelHeight": 740
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [],
+      "galleryApplications": [],
+      "bodySize": 16
+    },
+    {
+      "route": "/national",
+      "width": 860,
+      "height": 1000,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 560,
+        "panelHeight": 740
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 16
+    },
+    {
+      "route": "/international",
+      "width": 860,
+      "height": 1000,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 560,
+        "panelHeight": 740
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 16
+    },
+    {
+      "route": "/trichy",
+      "width": 860,
+      "height": 1000,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": null,
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 16
+    },
+    {
+      "route": "/chennai",
+      "width": 860,
+      "height": 1000,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": null,
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "ramapuram-01",
+        "ramapuram-02",
+        "ramapuram-03",
+        "ramapuram-04",
+        "ramapuram-05",
+        "ramapuram-06",
+        "mambalam-01",
+        "mambalam-02"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 16
+    },
+    {
+      "route": "/",
+      "width": 1080,
+      "height": 1000,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 740,
+        "panelHeight": 740
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [],
+      "galleryApplications": [],
+      "bodySize": 16
+    },
+    {
+      "route": "/national",
+      "width": 1080,
+      "height": 1000,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 740,
+        "panelHeight": 740
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 16
+    },
+    {
+      "route": "/international",
+      "width": 1080,
+      "height": 1000,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 740,
+        "panelHeight": 740
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 16
+    },
+    {
+      "route": "/trichy",
+      "width": 1080,
+      "height": 1000,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": null,
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 16
+    },
+    {
+      "route": "/chennai",
+      "width": 1080,
+      "height": 1000,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": null,
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "ramapuram-01",
+        "ramapuram-02",
+        "ramapuram-03",
+        "ramapuram-04",
+        "ramapuram-05",
+        "ramapuram-06",
+        "mambalam-01",
+        "mambalam-02"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 16
+    },
+    {
+      "route": "/",
+      "width": 1920,
+      "height": 1100,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 900,
+        "panelHeight": 900
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [],
+      "galleryApplications": [],
+      "bodySize": 18
+    },
+    {
+      "route": "/national",
+      "width": 1920,
+      "height": 1100,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 900,
+        "panelHeight": 900
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 18
+    },
+    {
+      "route": "/international",
+      "width": 1920,
+      "height": 1100,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 900,
+        "panelHeight": 900
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 18
+    },
+    {
+      "route": "/trichy",
+      "width": 1920,
+      "height": 1100,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": null,
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 18
+    },
+    {
+      "route": "/chennai",
+      "width": 1920,
+      "height": 1100,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": null,
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "ramapuram-01",
+        "ramapuram-02",
+        "ramapuram-03",
+        "ramapuram-04",
+        "ramapuram-05",
+        "ramapuram-06",
+        "mambalam-01",
+        "mambalam-02"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 18
+    },
+    {
+      "route": "/",
+      "width": 2560,
+      "height": 2160,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 900,
+        "panelHeight": 900
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [],
+      "galleryApplications": [],
+      "bodySize": 18
+    },
+    {
+      "route": "/national",
+      "width": 2560,
+      "height": 2160,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 900,
+        "panelHeight": 900
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 18
+    },
+    {
+      "route": "/international",
+      "width": 2560,
+      "height": 2160,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 900,
+        "panelHeight": 900
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 18
+    },
+    {
+      "route": "/trichy",
+      "width": 2560,
+      "height": 2160,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": null,
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 18
+    },
+    {
+      "route": "/chennai",
+      "width": 2560,
+      "height": 2160,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": null,
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "ramapuram-01",
+        "ramapuram-02",
+        "ramapuram-03",
+        "ramapuram-04",
+        "ramapuram-05",
+        "ramapuram-06",
+        "mambalam-01",
+        "mambalam-02"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 18
+    },
+    {
+      "route": "/",
+      "width": 3840,
+      "height": 2160,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 900,
+        "panelHeight": 900
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [],
+      "galleryApplications": [],
+      "bodySize": 18
+    },
+    {
+      "route": "/national",
+      "width": 3840,
+      "height": 2160,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 900,
+        "panelHeight": 900
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 18
+    },
+    {
+      "route": "/international",
+      "width": 3840,
+      "height": 2160,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": {
+        "svgHeight": 900,
+        "panelHeight": 900
+      },
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 18
+    },
+    {
+      "route": "/trichy",
+      "width": 3840,
+      "height": 2160,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": null,
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "trichy-01",
+        "trichy-02",
+        "trichy-03",
+        "trichy-04",
+        "trichy-05",
+        "trichy-06",
+        "trichy-07"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 18
+    },
+    {
+      "route": "/chennai",
+      "width": 3840,
+      "height": 2160,
+      "h1": 1,
+      "heroImages": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "missingHashes": [],
+      "map": null,
+      "courseDescriptions": 0,
+      "who": false,
+      "galleryIds": [
+        "ramapuram-01",
+        "ramapuram-02",
+        "ramapuram-03",
+        "ramapuram-04",
+        "ramapuram-05",
+        "ramapuram-06",
+        "mambalam-01",
+        "mambalam-02"
+      ],
+      "galleryApplications": [
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/",
+        "https://registration.srmtrichy.edu.in/"
+      ],
+      "bodySize": 18
+    }
+  ],
+  "runtimeErrors": []
+}

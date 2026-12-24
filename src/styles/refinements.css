@@ -1,0 +1,116 @@
+/* Owner-requested alignment and shared navigation refinement. */
+.shared-header .brand img { height: 48px; }
+.shared-header .bar { padding-block: 9px; }
+.shared-header nav > a { font-size: 14px; padding-inline: 15px; }
+.shared-nav-disclosure { position: relative; }
+.shared-nav-disclosure .institution-links { left: 0; right: auto; min-width: 250px; }
+.shared-header .institution-trigger { padding-inline: 15px; }
+
+/* One heading rhythm: label, title, then supporting copy on a shared centre. */
+.interior-page .interior-heading { display: block; text-align: center; max-width: 850px; margin: 0 auto 46px; }
+.interior-page .interior-heading > div:first-child { max-width: none; }
+.interior-page .interior-heading-copy { max-width: 650px; margin: 20px auto 0; }
+.interior-page .interior-heading h2 { text-wrap: balance; }
+.interior-page .title { text-align: center; }
+.interior-page .title p { margin-inline: auto; }
+.reference-page > section:not(.hero) > .wrap > .title { text-align: center; }
+.reference-page > .hero + .usp .title { margin-inline: auto; text-align: center; }
+.reference-page > .hero + .usp .title::before { margin-inline: auto; }
+.interior-page #documents .title, .interior-page #faq .title { text-align: left; }
+.interior-page #faq .wrap { grid-template-columns: 1fr; gap: 10px; }
+.interior-page #faq .title { text-align: center; }
+.interior-page #faq .faq { max-width: 930px; margin-inline: auto; }
+.faq-topics { justify-content: center; }
+.interior-page .notice { text-align: center; }
+.interior-page .notice p { max-width: 870px; margin-inline: auto; }
+.interior-page #map .title { max-width: 800px; margin-inline: auto; }
+.interior-closing { text-align: center; }
+.interior-closing h2 { text-wrap: balance; }
+.interior-closing-actions { justify-content: center; }
+.interior-closing .closing-contact { margin-left: 0; }
+.interior-closing::before { background: #06143ac9; }
+.interior-closing-photo { opacity: .38; }
+
+/* National and directory pages: image left. International: image right. */
+.advantage--international .advantage-feature { order: 2; }
+.advantage--international .advantage-stories { order: 1; }
+
+/* Swiper owns the translation; no scroll container or overflow scrollbar. */
+.campus-swiper.campus-photo-rail { display: block; width: 100%; max-width: 100%; overflow: hidden; padding: 5px 0; scroll-snap-type: none; scrollbar-width: none; }
+.campus-swiper::-webkit-scrollbar { display: none; }
+.campus-swiper .swiper-wrapper { gap: 0; align-items: stretch; }
+.campus-swiper .swiper-slide { min-width: 0; height: auto; }
+.campus-swiper .campus-photo { width: 100%; height: 390px; display: block; }
+.campus-gallery { overflow: hidden; }
+.gallery-controls button:disabled { opacity: .35; cursor: default; }
+.campus-swiper .swiper-notification { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* Keep geographic shapes and focus cues; remove rectangular focus frames. */
+.india svg :is(path[role=button],g[role=button]):focus,
+.india svg :is(path[role=button],g[role=button]):focus-visible { outline: none !important; border: 0; filter: drop-shadow(0 0 5px #e6c34a); }
+.india .pins g[aria-pressed=true] circle { fill: var(--gold2); filter: drop-shadow(0 0 3px #e6c34a); }
+
+/* Clear light/dark chapter changes instead of repeated adjacent backgrounds. */
+.interior-page .student-experience { background: #fff; }
+.interior-page .applicant-advantages { background: #f4f6fc; }
+.interior-page #categories { background: #f4f6fc; }
+.interior-page #programmes { background: #fff; }
+.interior-page > section:has(> .wrap > .notice) { background: #fff; }
+.interior-page #process { background: var(--ink); }
+.interior-page #documents { background: #f4f6fc; }
+.interior-page #fees { background: #fff; }
+.interior-page #heritage { background: #f4f6fc; }
+.interior-page #faq { background: #fff; }
+.interior-page #campus-life { background: #f4f6fc; }
+.interior-page--international > section:has(> .wrap > .notice) { background: #f4f6fc; }
+.interior-page--international #documents { background: #fff; }
+.interior-page--international #travel { background: #f4f6fc; }
+.interior-page--international #support { background: #fff; }
+.interior-page--international .planning-section { background: #f4f6fc; }
+.interior-page--international #heritage { background: #fff; }
+.interior-page--international #faq { background: #f4f6fc; }
+.interior-page--international #campus-life { background: #fff; }
+.interior-page--trichy .applicant-advantages, .interior-page--chennai .applicant-advantages,
+.interior-page--trichy #campus-life, .interior-page--chennai #campus-life { background: #fff; }
+.reference-page:not(.interior-page) > #why { background: var(--paper); }
+
+/* Genuine education photography sits behind a legible, quiet overlay. */
+.interior-page #process { position: relative; isolation: isolate; overflow: hidden; }
+.interior-page #process::before { content: ''; position: absolute; z-index: -1; inset: 0; opacity: .12; background: url('.././../public/img/experience/library.jpg') center/cover no-repeat; }
+.interior-page #process .wrap { position: relative; }
+.interior-page .planning-section { position: relative; isolation: isolate; }
+.interior-page .planning-section::before { content: ''; position: absolute; z-index: -1; inset: 0; opacity: .045; background: url('.././../public/img/experience/students.jpg') center/cover; }
+
+.student-experience-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 22px; }
+.interior-page .education-split > .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 48px; align-items: center; }
+.interior-page .education-split .title { grid-column: 1/-1; margin: 0 auto 12px; max-width: 800px; text-align: center; }
+.interior-page .education-split .tiles { display: grid; grid-template-columns: 1fr !important; gap: 14px; grid-column: 2; grid-row: 2; }
+.section-education-photo { min-width: 0; height: 500px; border-radius: 26px; overflow: hidden; grid-column: 1; grid-row: 2; margin: 0; }
+.section-education-photo img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.interior-page .education-split--international .tiles { grid-column: 1; }
+.education-split--international .section-education-photo { grid-column: 2; }
+.faq-layout { display: grid; grid-template-columns: 1fr 300px; gap: 28px; align-items: start; }
+.faq-support { padding: 30px; border-radius: 20px; background: var(--ink); color: #fff; position: sticky; top: 110px; }
+.faq-support .editorial-label { color: var(--gold2); }
+.faq-support h3 { font-size: 25px; margin-bottom: 18px; }
+.faq-support p { color: #d7e2f6; font-size: 13px; margin-bottom: 20px; }
+.faq-support a { display: block; margin-top: 15px; overflow-wrap: anywhere; font-size: 14px; }
+
+@media(max-width:1080px) {
+  .shared-header nav > a { font-size: 16px; padding: 13px 16px; }
+  .shared-nav-disclosure .institution-links { min-width: 0; }
+}
+@media(max-width:860px) {
+  .interior-hero .interior-hero-visual, .interior-hero .interior-hero-copy { grid-column: auto; grid-row: auto; }
+  .student-experience-actions { justify-content: center; }
+  .interior-page .interior-heading { margin-bottom: 32px; }
+  .interior-page .education-split > .wrap, .faq-layout { grid-template-columns: 1fr; }
+  .interior-page .education-split .title, .interior-page .education-split .tiles, .interior-page .education-split .section-education-photo { grid-column: 1; grid-row: auto; }
+  .section-education-photo { height: 350px; }
+  .faq-support { position: static; }
+}
+@media(max-width:560px) {
+  .shared-header .brand img { height: 42px; }
+  .campus-swiper .campus-photo { height: 330px; }
+  .interior-page .interior-heading h2, .interior-page .title h2 { font-size: 32px; }
+}

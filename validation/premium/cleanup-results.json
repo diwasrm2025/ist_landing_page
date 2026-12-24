@@ -1,0 +1,32 @@
+[
+  {
+    "path": "src/pages/RoutePlaceholder.jsx",
+    "exists": false,
+    "sourceReferences": []
+  },
+  {
+    "path": "src/data/imageAssets.json",
+    "exists": false,
+    "sourceReferences": []
+  },
+  {
+    "path": "public/assets/images/branding/apple-touch-icon.png",
+    "exists": false,
+    "sourceReferences": []
+  },
+  {
+    "path": "public/assets/images/originals/branding/apple-touch-icon.png",
+    "exists": false,
+    "sourceReferences": []
+  },
+  {
+    "path": "public/img/experience/sports.jpg",
+    "exists": false,
+    "sourceReferences": []
+  },
+  {
+    "path": "public/img/experience/campus.jpg",
+    "exists": false,
+    "sourceReferences": []
+  }
+]

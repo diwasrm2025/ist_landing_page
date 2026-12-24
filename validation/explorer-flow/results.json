@@ -1,0 +1,62 @@
+[
+  {
+    "route": "/national",
+    "width": 1440,
+    "passed": true
+  },
+  {
+    "route": "/international",
+    "width": 1440,
+    "passed": true
+  },
+  {
+    "route": "/trichy",
+    "width": 1440,
+    "passed": true
+  },
+  {
+    "route": "/chennai",
+    "width": 1440,
+    "passed": true
+  },
+  {
+    "route": "/national",
+    "width": 390,
+    "passed": true
+  },
+  {
+    "route": "/international",
+    "width": 390,
+    "passed": true
+  },
+  {
+    "route": "/trichy",
+    "width": 390,
+    "passed": true
+  },
+  {
+    "route": "/chennai",
+    "width": 390,
+    "passed": true
+  },
+  {
+    "route": "/national",
+    "width": 320,
+    "passed": true
+  },
+  {
+    "route": "/international",
+    "width": 320,
+    "passed": true
+  },
+  {
+    "route": "/trichy",
+    "width": 320,
+    "passed": true
+  },
+  {
+    "route": "/chennai",
+    "width": 320,
+    "passed": true
+  }
+]

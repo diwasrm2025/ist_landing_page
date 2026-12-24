@@ -1,0 +1,32 @@
+{
+  "results": [
+    {
+      "route": "/",
+      "mapTrichy": 7,
+      "mapChennai": 8
+    },
+    {
+      "route": "/national",
+      "mapTrichy": 7,
+      "mapChennai": 8,
+      "gallery": 7
+    },
+    {
+      "route": "/international",
+      "mapTrichy": 7,
+      "mapChennai": 8,
+      "gallery": 7
+    },
+    {
+      "route": "/trichy",
+      "directoryEntries": 15,
+      "gallery": 7
+    },
+    {
+      "route": "/chennai",
+      "directoryEntries": 15,
+      "gallery": 8
+    }
+  ],
+  "runtimeErrors": []
+}
