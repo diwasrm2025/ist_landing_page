@@ -13,8 +13,8 @@ import {usePageVisibilityMotion} from '../hooks/usePageVisibilityMotion.js';
 export default function SiteLayout() {
   usePageVisibilityMotion();
   const { solid, progress } = useScrollProgress();
-  const { pathname } = useLocation();
-  const interior=['/national','/international','/trichy','/chennai'].includes(pathname);
+  const pathname = useLocation().pathname.replace(/\/$/, '') || '/';
+  const interior=['/national','/international','/trichy','/chennai','/programmes'].includes(pathname);
   return (
     <>
       <a className="skip-link" href="#main-content">Skip to content</a>

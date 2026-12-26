@@ -1,18 +1,46 @@
-import { useMemo, useState } from 'react';
+import { useState } from 'react';
 import DetailDialog from '../components/DetailDialog.jsx';
 import { Arrow, Reveal, SectionHeading } from '../components/InteriorUI.jsx';
-import { descendants, first, textContent } from '../utils/referenceContent.js';
 import { destinationAssets } from '../data/interiorDesign.js';
 import { assetUrl } from '../utils/assetUrl.js';
+import '../styles/galleries.css';
 
-export default function DestinationGallery({ node }) {
-  const [selected,setSelected] = useState(null);
-  const destinations = useMemo(()=>{
-    const cards=descendants(node,n=>n.tag==='article');
-    return destinationAssets.map(asset=>{
-      const card=cards.find(item=>textContent(first(item,'h3')).toLowerCase().includes(asset.sourceTitle.toLowerCase()));
-      return {...asset,title:asset.displayTitle,description:textContent(first(card,'p'))};
-    });
-  },[node]);
-  return <section id="heritage" className="destination-section"><div className="wrap"><SectionHeading eyebrow="Make room for discovery" title="Discover Life Beyond the Campus"><p>{textContent(first(node,'p'))}</p></SectionHeading><div className="destination-grid">{destinations.map((d,index)=><Reveal as="button" key={d.image} type="button" className={`destination-card destination-card--${index}`} index={Math.min(index,3)} onClick={()=>setSelected(d)} aria-label={`Explore ${d.title}`}><img src={assetUrl(`img/destinations/${d.image}.jpg`)} alt={d.title} loading="lazy" width="1000" height="700"/><div className="destination-copy"><span>{d.label}</span><h3>{d.title}</h3><p>{d.description}</p><span className="destination-open">Explore destination<Arrow diagonal /></span></div></Reveal>)}</div><p className="image-credit">Destination photography: District Administrations, Government of Tamil Nadu. Select a place for its official visitor information.</p></div>{selected&&<DetailDialog title={selected.title} onDismiss={()=>setSelected(null)} className="destination-detail"><img className="destination-detail-photo" src={assetUrl(`img/destinations/${selected.image}.jpg`)} alt={selected.title} width="1000" height="700"/><div className="dialog-body"><span className="editorial-label">{selected.label}</span><p>{selected.description}</p><div className="detail-actions"><a className="btn navy" href={selected.source} target="_blank" rel="noopener noreferrer">Official visitor information<Arrow diagonal /></a><a className="text-link" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(selected.title==='Thanjavur'?'Brihadeeswarar Temple Thanjavur':selected.title+' Tamil Nadu')}`} target="_blank" rel="noopener noreferrer">View on map<Arrow /></a></div><p className="image-credit">Photography: District Administration, Government of Tamil Nadu.</p></div></DetailDialog>}</section>;
+const photo = place => assetUrl(place.image);
+
+export default function DestinationGallery({ city = 'trichy' }) {
+  const [place, select] = useState(null);
+  return <section id="heritage" className="destination-section">
+    <div className="wrap">
+      <SectionHeading eyebrow={city === 'chennai' ? 'In and around Chennai' : 'In and around Trichy'} title="Discover Life Beyond the Campus" />
+      <div className="place-grid">
+        {destinationAssets[city].map((item, index) => <Reveal as="button" index={index % 5} key={item.image} type="button" className="place-tile"
+          aria-haspopup="dialog" onClick={() => select(item)}>
+          <img src={photo(item)} alt="" loading="lazy" />
+          <span className="place-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+          <span className="place-expand"><Arrow diagonal /></span>
+          <span className="place-label">
+          <span className="place-kind">{item.subtitle}</span>
+          <strong>{item.title}</strong>
+          <span className="place-address">
+            <svg width="16" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+              <path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+            </svg>{item.address}
+          </span>
+          </span>
+        </Reveal>)}
+      </div>
+    </div>
+    {place && <DetailDialog title={place.title} onDismiss={() => select(null)} className="destination-detail">
+      <img className="place-full" src={photo(place)} alt={place.title} />
+      <div className="dialog-body">
+        <span className="editorial-label">{place.subtitle}</span>
+        <p>{place.address}</p>
+        <div className="detail-actions">
+          <a className="btn navy" href={'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(
+            (['Thanjavur','Samayapuram','Srirangam'].includes(place.title) ? place.subtitle : place.title) + ', ' + place.address
+          )} target="_blank" rel="noopener noreferrer">View on map<Arrow diagonal /></a>
+        </div>
+      </div>
+    </DetailDialog>}
+  </section>;
 }

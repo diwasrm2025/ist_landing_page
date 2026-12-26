@@ -25,4 +25,4 @@
 @media(max-width:1080px){.home-benefit-card{padding:26px;}}
 @media(max-width:860px){.home-benefits-cards{grid-template-columns:1fr;}.home-benefit-card{min-height:300px;padding:30px;}.home-benefits-heading{gap:24px;}}
 @media(max-width:560px){.benefits-heading-mark{display:none;}.home-benefits-heading{margin-bottom:26px;padding-bottom:24px;}.home-benefit-card{padding:26px;min-height:320px;}}
-@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.home-benefit-card{transition:translate .3s var(--ease),box-shadow .3s;}.home-benefit-card:hover{translate:0 -6px;box-shadow:0 22px 46px #0a25591a;}.home-benefit-action .interior-arrow{transition:translate .3s;}.home-benefit-card:hover .interior-arrow{translate:3px -3px;}}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.home-benefit-action .interior-arrow{transition:translate .3s;}.home-benefit-card:hover .interior-arrow{translate:3px -3px;}}

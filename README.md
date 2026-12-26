@@ -16,13 +16,13 @@ On Windows PowerShell, use `npm.cmd` if `npm.ps1` is blocked by execution policy
 
 React, React DOM, React Router and the owner-requested Swiper are the runtime dependencies; Vite and its official React plugin are development dependencies. No form backend, CSS framework, animation library or global state package is added.
 
-`src/styles/reference.css` is a byte-for-byte copy of the original CSS. `shell.css` contains the accessible skip link, routing scaffold and institution disclosure additions. The original 1080px/860px/560px breakpoints and reduced-motion rules are preserved. `public/img/` holds exact copies of all 35 original raster images. The touch icon uses its actual existing filename. Missing `theme.css` is not requested; 46 missing illustration paths are registered in `src/data/assetReview.js` for explicit decorative SVG fallbacks during page migration. No claim is made about the absent theme's appearance.
+`src/styles/reference.css` is a byte-for-byte copy of the original CSS. `shell.css` contains the accessible skip link, routing scaffold and institution disclosure additions. The original 1080px/860px/560px breakpoints and reduced-motion rules are preserved. `public/img/` holds exact copies of all 35 original raster images. The touch icon and favicon use the same image in `shared/brand`. Missing `theme.css` is not requested; 46 missing illustration paths are registered in `src/data/assetReview.json` for explicit decorative SVG fallbacks during page migration. No claim is made about the absent theme's appearance.
 
 ## Routing and hosting
 
-Routes: `/`, `/national`, `/international`, `/trichy`, `/chennai`, plus an unknown-route view. Legacy `index.html`, `national.html`, `international.html`, `trichy.html` and `chennai.html` paths replace the URL client-side while retaining query/hash. Internal links navigate in the same tab without reloading; external portal links retain a new tab. Each route/history navigation starts at top; existing hash targets take precedence, including targets that appear after lazy section modules load. Home section hashes and inner-page chapter links target implemented sections. Institution academic-field links use a discipline query parameter.
+Routes: `/`, `/programmes`, `/national`, `/international`, `/trichy`, `/chennai`, plus an unknown-route view. Legacy `index.html`, `programmes.html`, `national.html`, `international.html`, `trichy.html` and `chennai.html` paths replace the URL client-side while retaining query/hash. Internal links navigate in the same tab without reloading; external portal links retain a new tab. Each route/history navigation starts at top; existing hash targets take precedence, including targets that appear after lazy section modules load. Home section hashes and inner-page chapter links target implemented sections. Institution academic-field links use a discipline query parameter.
 
-Production must serve `dist/index.html` for application paths while serving actual static files normally. Vite's dev/preview server is not production hosting. The production provider is not confirmed, so no provider-specific configuration is claimed. A client-rendered 404 view under SPA fallback does not by itself return HTTP 404.
+Publish the entire `dist` directory. The Vite build emits a directory index for each page and the legacy HTML entry files. Enable directory indexes so a direct visit or refresh at `/national` serves `/national/index.html`. On a host without directory indexes, rewrite the five inner page paths to the root index while serving static assets normally. Preserve query strings and avoid redirecting extensionless URLs to legacy HTML paths.
 
 For subdirectory hosting, set `APP_BASE_PATH=/admissions/` at build time. Set the same value when running dev/preview for that prefixed build. This configures Vite assets and BrowserRouter together; the host fallback must use the same prefix. Root `/` is the current default. Do not deploy until the actual host/base path is confirmed.
 
@@ -65,3 +65,21 @@ Edit `src/data/institutions.json` for institution `name`, `websiteLink`, assets/
 Current checks: `node react-site/tests/validate-shared-institutions.mjs` and `node react-site/tests/validate-shared-interactions.mjs` from the repository root. Evidence: `react-site/validation/shared-institutions/`. Earlier browser scripts describe superseded designs.
 
 Institution Apply Now buttons read each record?s `applyNowLink` directly in `src/data/institutions.json`. Validate rendered destinations with `node react-site/tests/validate-institution-links.mjs`.
+
+## Image library
+
+Use paths relative to `public/img/`. Keep photos used by more than one section in a single shared location.
+
+| Folder | Use |
+| --- | --- |
+| shared/brand | Logos, emblem and browser icons |
+| shared/students | Home hero and closing banner, application steps, student experience and documents |
+| shared/travel | Airport and railway photos used in travel and other sections |
+| shared/landmarks | Trichy hero and destination gallery |
+| shared/campuses | Medical campus previews used across the directory, gallery and field selector |
+| building and logos | Shared institution records |
+| admissions/how-to-apply | Application-only images |
+| admissions/destinations | Gallery-only landmarks |
+| chennai/hero | Chennai hero |
+| international/advantages | International applicant feature |
+| originals/destinations | Earlier versions kept for reference |

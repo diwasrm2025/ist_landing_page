@@ -4,7 +4,6 @@
 .foundation-page { min-height:62vh; padding-top:160px; background:var(--paper); }
 .foundation-page h1 { font-size:clamp(32px,5vw,60px); }
 .foundation-page p { margin:20px 0; color:var(--muted); }
-.institution-nav { position:relative; }
 .institution-trigger { display:flex; align-items:center; gap:6px; border:0; padding:9px 14px; border-radius:40px; background:transparent; color:inherit; font:500 14px/1.65 Inter,Arial,sans-serif; cursor:pointer; }
 .institution-trigger:hover, .institution-trigger[aria-expanded=true] { background:var(--navy); color:#fff; }
 .institution-links { position:absolute; right:0; top:calc(100% + 8px); min-width:230px; padding:8px; border:1px solid #cdd5ea; border-radius:20px; background:#fff; box-shadow:0 24px 50px #12439330; }
@@ -15,4 +14,31 @@
 @media(max-width:1080px) {
   .institution-trigger { width:100%; justify-content:space-between; padding:13px 16px; font-size:16px; }
   .institution-links { position:static; min-width:0; margin:4px 0; box-shadow:none; }
+}
+
+/* Both photo and application sequences use the same visible clock. */
+.rotation-timer { display:flex; align-items:center; gap:14px; margin:20px 0; font-size:var(--text-caption); font-weight:600; color:var(--navy); }
+.rotation-track { height:5px; flex:1; border-radius:8px; overflow:hidden; background:#8798b748; }
+.rotation-track i { display:block; height:100%; transform-origin:left; background:#eebd34; animation:rotation-fill linear both; }
+.rotation-timer button { cursor:pointer; color:inherit; padding:8px 15px; min-height:44px; border:1px solid currentColor; border-radius:30px; font:inherit; background:transparent; }
+.rotation-timer button:hover { background:#829bcc26; }
+.how-to-apply .rotation-timer { color:white; }
+@keyframes rotation-fill { from { transform:scaleX(0); } to { transform:scaleX(1); } }
+@media(prefers-reduced-motion:reduce) { .rotation-track { display:none; } }
+
+@media(max-width:1080px) {
+  .shared-header #menu { max-height:calc(100dvh - 106px); overflow-y:auto; overscroll-behavior:contain; }
+  .shared-header #menu .institution-links { position:static; min-width:0; width:100%; box-shadow:none; background:#f0f4fa; }
+  .shared-header #menu .institution-trigger { width:100%; justify-content:space-between; padding:14px 16px; }
+  .shared-header #menu .institution-links a { white-space:normal; overflow-wrap:anywhere; }
+}
+@media(max-width:560px) {
+  .shared-header .bar { min-width:0; padding-inline:12px; }
+  .shared-header .brand img { max-width:46vw; height:auto; }
+  .shared-header #menu .drawer { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .shared-header .drawer .btn { min-width:0; padding-inline:8px; }
+  .premium-home-hero .premium-home-copy h1 { font-size:clamp(26px,7.4vw,40px); line-height:1.13; }
+  .premium-home-hero .premium-home-copy { padding-inline:0; }
+  .rotation-timer { gap:9px; font-size:12px; }
+  .rotation-timer button { padding-inline:10px; }
 }

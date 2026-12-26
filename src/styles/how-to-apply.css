@@ -5,12 +5,6 @@
 .how-to-apply .interior-heading h2 { color: #fff; }
 .how-to-apply .interior-heading-copy p { color: #c5d2e9; }
 .application-journey { display: grid; grid-template-columns: .85fr 1.35fr; gap: 30px; align-items: stretch; }
-.application-autoplay-controls { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px; margin:-12px 0 18px; color:#c5d2e9; font-size: var(--text-caption); }
-.application-autoplay-controls button { min-height:40px; padding:10px 16px; border:1px solid #ffffff40; border-radius:30px; background:#ffffff0a; color:#ffe18a; font: 600 var(--text-caption) Inter,Arial,sans-serif; cursor:pointer; }
-.application-autoplay-controls button:disabled { opacity:.65; cursor:default; }
-.application-auto-bar { height:3px; margin-bottom:25px; overflow:hidden; border-radius:5px; background:#ffffff20; }
-.application-auto-bar > i { display:block; width:100%; height:100%; transform-origin:left; background:#ffdf78; animation:application-countdown 8s linear both; }
-@keyframes application-countdown { from { transform:scaleX(0); } to { transform:scaleX(1); } }
 .application-step-list { display: flex; flex-direction: column; gap: 10px; }
 .application-step-list > button { position: relative; display: flex; align-items: center; gap: 18px; flex: 1; min-height: 84px; width: 100%; padding: 18px 22px; border: 1px solid #ffffff1f; border-radius: 16px; background: #ffffff05; color: #e2e9f6; text-align: left; cursor: pointer; font: inherit; transition: background .25s, border-color .25s, color .25s; }
 .application-step-list > button:hover { background: #ffffff0c; border-color: #ffffff50; }
@@ -42,9 +36,6 @@
 .application-panel-navigation > button:disabled { color: #aab2c2; cursor: default; }
 .application-panel-navigation .interior-arrow { width: 17px; }
 .application-back-arrow { display: inline-flex; rotate: 180deg; }
-.application-panel-navigation > span { display: flex; align-items: center; gap: 5px; }
-.application-panel-navigation i { display: block; width: 5px; height: 5px; border-radius: 50%; background: #dce2ed; }
-.application-panel-navigation i.current { width: 17px; border-radius: 4px; background: var(--gold); }
 .application-help { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 7px; margin-top: 30px; color: #b9c8e0; font-size: var(--text-caption); }
 .application-help a { display: inline-flex; align-items: center; gap: 7px; color: #ffe18a; }
 .application-help .interior-arrow { width: 15px; }
@@ -86,8 +77,5 @@
   .application-action { font-size: var(--text-caption); padding: 13px 18px; max-width: 100%; }
   .application-panel-navigation { gap: 10px; min-height: 72px; }
   .application-panel-navigation > button { font-size: var(--text-caption); gap: 4px; }
-  .application-panel-navigation > span { gap: 4px; }
-  .application-panel-navigation i { width: 4px; height: 4px; }
-  .application-panel-navigation i.current { width: 11px; }
   .application-help { line-height: 1.8; font-size: var(--text-caption); }
 }

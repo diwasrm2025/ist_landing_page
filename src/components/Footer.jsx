@@ -7,7 +7,7 @@ export default function Footer() {
   return (
     <footer>
       <div className="wrap cols">
-        <div><img className="flogo" src={assetUrl(assets.logo)} alt="SRM IST Tiruchirappalli" width="640" height="284" /><p>{site.name}</p></div>
+        <div><img className="flogo" src={assetUrl(assets.logo)} alt="SRM IST Tiruchirappalli" width="640" height="284" /><p>{site.name}</p><a href={assetUrl("photo-credits.txt")}>Photo credits</a></div>
         {footerGroups.map(group => <div key={group.title}><h3>{group.title}</h3>
           {group.links.map(link => <SiteLink key={`${link.to}:${link.label}`} to={link.to}>{link.label}</SiteLink>)}
         </div>)}

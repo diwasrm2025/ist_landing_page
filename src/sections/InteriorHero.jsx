@@ -16,12 +16,12 @@ export default function InteriorHero({ node, config, isDirectory }) {
         <span className="editorial-label">{national ? 'National Admissions / Your future starts here' : config.eyebrow}</span>
         <h1 id="interior-title">{national ? 'Your next chapter' : config.title || textContent(first(node, 'h1'))}</h1>
         {national && <p className="hero-intro-statement">A little direction.<br/><strong>A world of possibilities.</strong></p>}
-        <p>{config.description || textContent(first(node, 'p'))}</p>
-        <div className="interior-hero-actions"><a className="btn gold" href={isDirectory ? '#institutions' : '#programmes'}>{isDirectory ? 'Explore Institutions' : 'Explore Programmes'}<Arrow /></a><ActionLink to={site.portal} variant="ghost">Apply Now</ActionLink></div>
+        <p>{isDirectory ? 'Explore the institutions, academic fields and landmarks in ' + (config.variant === 'chennai' ? 'Chennai.' : 'Tiruchirappalli.') : config.description || textContent(first(node, 'p'))}</p>
+        <div className="interior-hero-actions"><SiteLink className="btn gold" to={isDirectory ? '#campus-institutions' : '/programmes'}>{isDirectory ? 'Explore Institutions' : 'Explore Programmes'}<Arrow /></SiteLink><ActionLink to={site.portal} variant="ghost">Apply Now</ActionLink></div>
         {config.airport && <a className="airport-arrival-link text-link" href="#travel">Plan your arrival in Trichy<Arrow /></a>}
         <div className="hero-guidance"><span className="hero-guidance-dot" />{isDirectory ? 'Find your campus. Explore your options.' : 'Explore. Prepare. Take your next step.'}</div>
       </div>
-      <HeroMedia className="interior-hero-visual" image={config.image} alt={config.imageAlt} caption={config.caption} airport={config.airport} word={heroWords[config.variant]} />
+      <HeroMedia className="interior-hero-visual" image={config.image} alt={config.imageAlt} caption={config.caption} word={heroWords[config.variant]} />
     </div>
   </section>;
 }

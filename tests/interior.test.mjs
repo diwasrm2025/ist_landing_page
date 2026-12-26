@@ -1,7 +1,8 @@
 ﻿import test from 'node:test';
 import assert from 'node:assert/strict';
 import pages from '../src/data/referencePages.json' with { type: 'json' };
-import { programmesFromSection, institutionsFromSection, filterProgrammes, institutionDiscipline } from '../src/utils/referenceContent.js';
+import { programmesFromSection, institutionsFromSection, filterProgrammes } from './referenceFixtures.mjs';
+import { institutionDiscipline } from '../src/utils/referenceContent.js';
 
 const programmes = path => programmesFromSection(pages[path].find(n => n.attrs?.id === 'programmes'));
 

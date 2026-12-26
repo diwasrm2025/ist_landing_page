@@ -3,7 +3,7 @@ import { Arrow, SectionHeading } from '../components/InteriorUI.jsx';
 import { site } from '../data/site.js';
 
 export function ApplicantSwitch({ path }) {
-  return <div className="applicant-switch"><div className="wrap"><span>Admission guidance for</span><nav aria-label="Applicant admission guidance"><SiteLink to="/national#programmes" aria-current={path==='/national'?'page':undefined}>National applicants<Arrow diagonal/></SiteLink><SiteLink to="/international#categories" aria-current={path==='/international'?'page':undefined}>International applicants<Arrow diagonal/></SiteLink></nav></div></div>;
+  return <div className="applicant-switch"><div className="wrap"><span>Admission guidance for</span><nav aria-label="Applicant admission guidance"><SiteLink to="/national" aria-current={path==='/national'?'page':undefined}>National applicants<Arrow diagonal/></SiteLink><SiteLink to="/international#categories" aria-current={path==='/international'?'page':undefined}>International applicants<Arrow diagonal/></SiteLink></nav></div></div>;
 }
 
 export default function AdmissionPlanning() {

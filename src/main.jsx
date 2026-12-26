@@ -6,8 +6,6 @@ import './styles/reference.css';
 import './styles/design-tokens.css';
 import './styles/shell.css';
 import './styles/interior.css';
-import './styles/refinements.css';
-import './styles/experience-cards.css';
 import './styles/premium.css';
 import './styles/reference-flow.css';
 import './styles/homepage-revamp.css';

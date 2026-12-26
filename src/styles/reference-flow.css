@@ -83,7 +83,6 @@
  .hero-media .hero-media-caption { left:12px; right:12px; bottom:14px; padding:12px; }
  .hero-layout--cinematic .hero-media-caption { left:auto; max-width:70%; }
 }
-@media(prefers-reduced-motion:reduce) { .hero-photo img { animation:none!important; transform:none; } }
 .premium-home-copy { margin:0 auto; }
 .hero.premium-home-hero .hero-outline { top:120px; right:24px; }
 @media(max-width:560px) { .hero.premium-home-hero .hero-outline { top:112px; right:8px; } }

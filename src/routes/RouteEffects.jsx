@@ -11,7 +11,8 @@ export default function RouteEffects() {
   useLayoutEffect(() => {
     let id;
     try { id = decodeURIComponent(hash.slice(1)); } catch { id = ''; }
-    if (['/national','/international'].includes(pathname) && ['who','eligibility'].includes(id)) id = 'programmes';
+    if (['campus-life','institutions'].includes(id)) id = 'campus-institutions';
+    if (id === 'campus-institutions' && /^\/(national|international)\/?$/.test(pathname)) id = 'advantages';
     let observer, timeout;
     const move = target => {
       if (target) target.scrollIntoView({ behavior: 'instant', block: 'start' });

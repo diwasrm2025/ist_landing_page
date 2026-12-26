@@ -27,37 +27,37 @@
       "applyNowLink": "https://registration.srmeaswari.ac.in/",
       "image": "img/building/Easwari Engineering College.png",
       "logo": "img/logos/Easwari Engineering College.png",
-      "note": "Sample: 120 seats, admissions open"
+      "note": "Admission Opens"
     },
     {
       "id": "ramapuram-02",
       "locationId": "ramapuram",
       "name": "SRM Institute of Science & Technology",
       "websiteLink": "https://srmrmp.edu.in/",
-      "applyNowLink": "https://registration.srmrmp.edu.in/liberal-arts-and-business-studies-form-2027",
+      "applyNowLink": "https://registration.srmrmp.edu.in/",
       "image": "img/building/SRM Institute of Science & Technology.webp",
       "logo": "img/logos/SRM Institute of Science & Technology.webp",
-      "note": "Sample: 300 seats, admissions open"
+      "note": "Admission Opens"
     },
     {
       "id": "ramapuram-03",
       "locationId": "ramapuram",
       "name": "SRM School of Environment, Architecture & Design",
       "websiteLink": "https://sead.srmrmp.edu.in/",
-      "applyNowLink": "https://registration.srmtrichy.edu.in/",
+      "applyNowLink": "https://registration.srmrmp.edu.in/",
       "image": "img/building/SRM School of Environment, Architecture & Design.jpg",
       "logo": "img/logos/SRM School of Environment, Architecture & Design.png",
-      "note": "Sample: 60 seats, admissions open"
+      "note": "Admission Opens"
     },
     {
       "id": "ramapuram-04",
       "locationId": "ramapuram",
       "name": "SRMIST - College of Science & Humanities",
       "websiteLink": "https://fsh.srmrmp.edu.in/",
-      "applyNowLink": "https://registration.srmrmp.edu.in/liberal-arts-and-business-studies-form-2027",
+      "applyNowLink": "https://registration.srmrmp.edu.in/",
       "image": "img/building/SRMIST - College of Science & Humanities.webp",
       "logo": "img/logos/SRMIST - College of Science & Humanities.webp",
-      "note": "Sample: 240 seats, admissions open"
+      "note": "Admission Opens"
     },
     {
       "id": "ramapuram-05",
@@ -67,7 +67,7 @@
       "applyNowLink": "https://registration.srmdentalcollege.ac.in/",
       "image": "img/building/SRM Dental College and Hospital.jpg",
       "logo": "img/logos/SRM Dental College and Hospital.png",
-      "note": "Sample: 60 seats, admissions open"
+      "note": "Admission Opens"
     },
     {
       "id": "ramapuram-06",
@@ -76,7 +76,7 @@
       "websiteLink": "https://srmhospitals.com/",
       "image": "img/building/SRM Prime Hospital.webp",
       "logo": "img/logos/SRM Prime Hospital.png",
-      "note": "Sample: 300 beds, 24-hour care"
+      "note": "Admission Opens"
     },
     {
       "id": "trichy-01",
@@ -86,7 +86,7 @@
       "applyNowLink": "https://apply.mchrc.srmtrichy.edu.in/",
       "image": "img/building/Trichy SRM Medical College Hospital and Research Centre.jpg",
       "logo": "img/logos/Trichy SRM Medical College Hospital and Research Centre.png",
-      "note": "Sample: 240 seats, admissions open"
+      "note": "Admission Opens"
     },
     {
       "id": "trichy-02",
@@ -96,7 +96,7 @@
       "applyNowLink": "https://apply.mchrc.srmtrichy.edu.in/",
       "image": "img/building/Trichy SRM Medical College Hospital and Research Centre - Allied Health Sciences.jpg",
       "logo": "img/logos/Trichy SRM Medical College Hospital and Research Centre - Allied Health Sciences.png",
-      "note": "Sample: 240 seats, admissions open"
+      "note": "Admission Opens"
     },
     {
       "id": "trichy-03",
@@ -106,7 +106,7 @@
       "applyNowLink": "https://apply.trp.srmtrichy.edu.in/",
       "image": "img/building/SRM TRP Engineering College.jpg",
       "logo": "img/logos/SRM TRP Engineering College.png",
-      "note": "Sample: 240 seats, admissions open"
+      "note": "Admission Opens"
     },
     {
       "id": "trichy-04",
@@ -116,7 +116,7 @@
       "applyNowLink": "https://apply.asc.srmtrichy.edu.in/",
       "image": "img/building/College-Photo-for-Governing-Council-2-1024x680-1.webp",
       "logo": "img/logos/SRM Trichy Arts and Science College.png",
-      "note": "Sample: 240 seats, admissions open"
+      "note": "Admission Opens"
     },
     {
       "id": "trichy-05",
@@ -126,7 +126,7 @@
       "applyNowLink": "https://apply.nc.srmtrichy.edu.in/",
       "image": "img/building/SRM Trichy College of Nursing.jpg",
       "logo": "img/logos/SRM Trichy College of Nursing.webp",
-      "note": "Sample: 300 seats, admissions open"
+      "note": "Admission Opens"
     },
     {
       "id": "trichy-06",
@@ -136,7 +136,7 @@
       "applyNowLink": "https://registration.srmtrichy.edu.in/",
       "image": "img/building/SRM Institute of Science and Technology - Tiruchirappalli.jpeg",
       "logo": "img/logos/SRM Institute of Science and Technology - Tiruchirappalli.webp",
-      "note": "Sample: 120 seats, admissions open"
+      "note": "Admission Opens"
     },
     {
       "id": "trichy-07",
@@ -144,9 +144,9 @@
       "name": "SRMIST - Institute of Hotel Management",
       "websiteLink": "https://srmtrichy.edu.in/institution/institute-of-hotel-management",
       "applyNowLink": "https://registration.srmtrichy.edu.in/",
-      "image": "img/building/SRMIST - Institute of Hotel Management.jpg",
+      "image": "img/building/SRMIST - Institute of Hotel Management.JPG",
       "logo": "img/logos/SRMIST - Institute of Hotel Management.webp",
-      "note": "Sample: 120 seats, admissions open"
+      "note": "Admission Opens"
     },
     {
       "id": "mambalam-01",
@@ -155,7 +155,7 @@
       "websiteLink": "https://srmhospitals.com/",
       "image": "img/building/SRM Prime Hospital.webp",
       "logo": "img/logos/SRM Prime Hospital.png",
-      "note": "Sample: 300 beds, 24-hour care"
+      "note": "Admission Opens"
     },
     {
       "id": "mambalam-02",
@@ -165,7 +165,7 @@
       "applyNowLink": "https://srmnightingaleschool.edu.in/admission/",
       "image": "img/building/SRM Nightingale Higher Secondary School.jpg",
       "logo": "img/logos/SRM Nightingale Higher Secondary School.png",
-      "note": "Sample: classes 1 to 12"
+      "note": "Admission Opens"
     }
   ]
 }

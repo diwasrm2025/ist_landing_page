@@ -7,12 +7,12 @@ import { legacyTarget, pageRoutes } from '../src/routes/routeConfig.js';
 import { assetUrl } from '../src/utils/assetUrl.js';
 
 test('legacy URLs retain query strings and target hashes without introducing extra pages', () => {
-  const expected = { 'index': '/', 'national': '/national', 'international': '/international', 'trichy': '/trichy', 'chennai': '/chennai' };
+  const expected = { 'index': '/', 'programmes': '/programmes', 'national': '/national', 'international': '/international', 'trichy': '/trichy', 'chennai': '/chennai' };
   for (const [name, target] of Object.entries(expected)) {
     assert.equal(legacyTarget(`/${name}.html`, '?source=legacy', '#documents'), `${target}?source=legacy#documents`);
   }
   assert.equal(legacyTarget('/not-a-page.html'), null);
-  assert.equal(pageRoutes.length, 5);
+  assert.equal(pageRoutes.length, 6);
 });
 
 test('institution entry points preserve distinct initial selections', () => {
@@ -39,7 +39,10 @@ test('every copied raster asset matches its original bytes and the CSS cascade i
   const hash = buffer => createHash('sha256').update(buffer).digest('hex');
   for (const original of files) {
     const relative = original.slice(root.length);
-    assert.equal(hash(await readFile(original)), hash(await readFile(new URL(`../public/${relative}`, import.meta.url))), relative);
+    const target = relative === 'img/banner.jpg' ? 'img/shared/students/banner.jpg'
+      : relative.split('/').length === 2 ? relative.replace('img/', 'img/shared/brand/')
+      : relative;
+    assert.equal(hash(await readFile(original)), hash(await readFile(new URL(`../public/${target}`, import.meta.url))), relative);
   }
   assert.equal(hash(await readFile(`${root}styles.css`)), hash(await readFile(new URL('../src/styles/reference.css', import.meta.url))));
 });

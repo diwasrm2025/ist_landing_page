@@ -12,10 +12,8 @@ h1,h2,h3,h4,strong { font-family:var(--font-heading); }
 .reference-page .wrap,.interior-page .wrap,.interior-closing .wrap { width:min(1240px,100% - 64px); }
 .reference-page :is(.title p,.interior-heading-copy p) { font-size:var(--text-lead); line-height:1.7; }
 .reference-page .editorial-label,.editorial-dialog .editorial-label,.interior-closing .editorial-label { font-size:var(--text-caption); letter-spacing:.14em; }
-.reference-page :is(.programme-official-note,.content-review-note,.image-credit,.source-sample,.course-hierarchy,.course-confirmation,.course-card-facts dt,.course-facts dt,.gallery-controls,.course-facts dd) { font-size:var(--text-small); line-height:1.7; }
-.reference-page :is(.programme-meta,.programme-results-line,.field-label,.course-row-actions,.course-academic-actions button,.application-help,.map-institution-status,.map-institution-card-copy > span,.advantage-number,.applicant-switch > .wrap > span) { font-size:var(--text-small); }
-.reference-page :is(.ist-course-filters,.institution-filters) :is(label,input,select) { font-size:1rem; }
-.reference-page :is(.ist-course-filters,.institution-filters) :is(input,select) { min-height:54px; background:#fff; border-color:var(--line); border-radius:12px; }
+.reference-page .ist-course-filters :is(label,input,select) { font-size:1rem; }
+.reference-page .ist-course-filters :is(input,select) { min-height:54px; background:#fff; border-color:var(--line); border-radius:12px; }
 .reference-page .editorial-tabs button { font-size:var(--text-small); padding:12px 20px; min-height:46px; }
 .btn,.btn.sm,.btn.xl { font:600 var(--text-small)/1.4 var(--font-body); min-height:48px; padding:14px 24px; gap:12px; border-radius:999px; }
 .btn.xl { font-size:1rem; padding:18px 32px; min-height:56px; }
@@ -42,30 +40,23 @@ footer a:hover { color:#f0d878; text-decoration:underline; text-underline-offset
 .foundation-page p { max-width:55ch; margin:24px 0 32px; }
 /* Distinct, reusable hero compositions. */
 .hero-media { position:relative; isolation:isolate; min-width:0; }
-.hero-media > img { width:100%; height:100%; object-fit:cover; display:block; }
 .hero-outline { position:absolute; pointer-events:none; z-index:1; font:700 clamp(64px,10vw,156px)/1 var(--font-heading); letter-spacing:-.045em; color:transparent; -webkit-text-stroke:1px #ffffff95; text-wrap:nowrap; }
 .hero-media-caption { position:absolute; z-index:2; bottom:24px; left:24px; right:24px; display:flex; align-items:center; justify-content:space-between; gap:16px; color:#fff; font-size:var(--text-small); background:#071d43e3; padding:16px 20px; border:1px solid #ffffff30; border-radius:12px; }
-.hero-photo-credit { position:absolute; z-index:3; bottom:-48px; left:0; color:var(--muted); font-size:var(--text-caption); line-height:1.5; }
-.hero-photo-credit a { text-decoration:underline; text-underline-offset:3px; }
 .reference-page .premium-home-hero { height:min(920px,100svh); min-height:720px; padding:0; align-items:end; }
 .premium-home-hero .hero-media { position:absolute; inset:0; }
-.premium-home-hero .hero-media > img { object-position:center 34%; }
 .premium-home-hero::after { background:linear-gradient(90deg,#061737cc,#06173766),linear-gradient(0deg,#061737f5, #06173775 55%,#06173730); }
 .premium-home-hero .hero-outline { top:22%; left:4%; font-size:clamp(80px,12vw,190px); opacity:.6; }
 .premium-home-copy { position:relative; z-index:2; display:grid; grid-template-columns:1.5fr 1fr; gap:64px; align-items:end; padding-bottom:92px; }
 .premium-home-copy h1 { font-size:clamp(44px,4.8vw,76px); color:#fff; text-wrap:initial; }
 .premium-home-copy h1 > span { color:#f0d878; }
-.home-hero-greeting { display:block; margin:12px 0; font-size:var(--text-lead); }
 .premium-home-aside { padding-bottom:8px; border-top:1px solid #ffffff55; padding-top:28px; }
 .premium-home-aside .editorial-label { color:#f0d878; }
 .premium-home-aside p { color:#edf1fa; font-size:var(--text-lead); margin-bottom:28px; }
-.hero-explore-link { display:inline-flex; gap:18px; align-items:center; margin-top:24px; font-size:var(--text-small); }
 .hero-scroll-link { position:absolute; z-index:3; bottom:25px; right:max(32px,calc((100vw - 1240px)/2)); font-size:var(--text-caption); color:#fff; display:flex; gap:20px; }
 .interior-page .interior-hero { padding:156px 0 72px; background:radial-gradient(ellipse at 80% 0,#e9eef8,transparent 65%),#f7f8fb; }
 .interior-hero .interior-hero-grid { grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:72px; align-items:center; }
 .interior-hero .interior-hero-copy { grid-column:1; grid-row:1; padding:0; }
 .interior-hero .interior-hero-visual { grid-column:2; grid-row:1; height:570px; margin:0; }
-.interior-hero .interior-hero-visual > img { border-radius:28px; }
 .interior-hero h1 { font-size:var(--text-h1); letter-spacing:-.045em; text-wrap:balance; }
 .interior-hero .interior-breadcrumb { margin-bottom:32px; font-size:var(--text-small); }
 .interior-hero-copy > p { max-width:49ch; margin:24px 0 30px; color:var(--muted); font-size:var(--text-lead); line-height:1.7; }
@@ -99,6 +90,7 @@ footer a:hover { color:#f0d878; text-decoration:underline; text-underline-offset
 .document-local-note { font-size:var(--text-caption); color:var(--muted); margin-top:18px; line-height:1.7; }
 /* Varied admissions, institution and editorial chapter treatments. */
 .interior-page .applicant-advantages { background:linear-gradient(135deg,#f4f6fa,#fbfcff); }
+.interior-page:is(.interior-page--chennai,.interior-page--trichy) #advantages { background:#fff; }
 .advantage-composition { gap:32px; }
 .advantage-feature { border-radius:28px; min-height:560px; }
 .advantage-feature > div { padding:38px; }
@@ -109,7 +101,6 @@ footer a:hover { color:#f0d878; text-decoration:underline; text-underline-offset
 .reference-page .advantage-story h3 { font-size:var(--text-h3); }
 .reference-page .advantage-story .text-link { font-size:var(--text-small); }
 .advantage--international .advantage-story { padding:24px; }
-.advantage--directory .advantage-feature { min-height:380px; }
 .interior-page .ist-scope-note { background:#f7f8fc; font-size:var(--text-small); padding:22px 26px; }
 .ist-course-filters { padding:26px; background:#f7f8fc; border:1px solid var(--line); border-radius:22px; }
 .college-accordion { border-radius:20px; box-shadow:var(--shadow-soft); margin-bottom:20px; }
@@ -118,13 +109,10 @@ footer a:hover { color:#f0d878; text-decoration:underline; text-underline-offset
 .reference-page .department-accordion summary strong { font-size:var(--text-h4); }
 .accordion-eyebrow,.accordion-count { font-size:var(--text-caption); }
 .department-accordion > summary { padding-block:26px; }
-.ist-course-explorer .department-courses .programme-result { padding:26px; border-radius:18px; background:#f7f9fc; transition:border-color var(--motion-fast),box-shadow var(--motion-fast); }
-.ist-course-explorer .department-courses .programme-result:hover { border-color:#9cadd0; box-shadow:var(--shadow-soft); }
-.ist-course-explorer .department-courses .programme-result h3 { font-size:var(--text-h3); }
 .course-row-actions { padding-top:16px; border-top:1px solid var(--line); }
 .interior-page #process.how-to-apply { padding-block:var(--space-section); background:#071d43; }
 .application-step-list > button { padding:22px; min-height:96px; }
-.application-step-name small,.application-autoplay-controls,.application-autoplay-controls button { font-size:var(--text-caption); }
+.application-step-name small { font-size:var(--text-caption); }
 .application-step-name > span { font-size:var(--text-h4); }
 .application-detail-panel > p { font-size:var(--text-body); line-height:1.8; }
 .application-detail-panel h3 { font-size:var(--text-h2); }
@@ -132,21 +120,6 @@ footer a:hover { color:#f0d878; text-decoration:underline; text-underline-offset
 .application-photo-banner { height:230px; }
 .application-photo-banner > div > span { font-size:var(--text-caption); }
 .application-panel-navigation { gap:12px; }
-.institution-grid { gap:24px; }
-.institution-card { border-radius:24px; border:1px solid var(--line); box-shadow:var(--shadow-soft); }
-.institution-card-body { padding:28px; }
-.institution-card-body h3 { font-size:var(--text-h3); margin-bottom:18px; }
-.institution-card-title img { width:56px; height:56px; object-fit:contain; }
-.institution-card-title span { font-size:var(--text-small); }
-.institution-image { height:230px; }
-.institution-index { width:40px; height:40px; font-size:var(--text-caption); }
-.institution-actions .btn { padding:13px 16px; }
-.destination-section .destination-grid { gap:24px; }
-.destination-card { border-radius:24px; }
-.destination-copy { background:linear-gradient(transparent,#061737df 45%,#061737f5); padding:55px 26px 28px; }
-.destination-copy > span,.destination-open { font-size:var(--text-small); }
-.destination-copy p { color:#e2e9f7; }
-.reference-page .destination-copy h3 { font-size:var(--text-h3); }
 .interior-page .faq-support { top:calc(var(--header-offset) + 20px); }
 .faq-support a,.reference-page .faq-support p { font-size:var(--text-small); }
 .admissions-faq-section summary { padding-block:26px; font-size:var(--text-h4); }
@@ -157,7 +130,6 @@ footer a:hover { color:#f0d878; text-decoration:underline; text-underline-offset
 .reference-page .map-institution-list { max-height:550px; }
 .reference-page .map-institution-card { align-items:start; padding:20px; }
 .reference-page .map-institution-actions { gap:12px; }
-.reference-page .campus-photo > div > span { font-size:var(--text-caption); }
 .interior-closing { padding-block:var(--space-section); }
 .interior-closing .interior-closing-photo { opacity:.5; }
 .interior-closing p { font-size:var(--text-lead); line-height:1.7; }
@@ -194,17 +166,11 @@ footer a:hover { color:#f0d878; text-decoration:underline; text-underline-offset
 .finale > .wrap { max-width:900px; }
 .finale p { font-size:var(--text-lead); max-width:650px; margin-inline:auto; }
 @media(prefers-reduced-motion:no-preference) {
- .hero-media > img { animation:premium-image-in 1.4s var(--ease) both; }
  .interior-hero-copy > :is(h1,p,.interior-hero-actions),.premium-home-copy > div { animation:premium-text-in .8s var(--ease) both; }
  .interior-hero-copy > p { animation-delay:.12s; }
  .interior-hero-actions { animation-delay:.2s; }
  .premium-home-aside { animation-delay:.18s !important; }
- .institution-card,.advantage-story { transition:transform var(--motion-fast),box-shadow var(--motion-fast); }
- .institution-card:hover,.advantage-story:hover { transform:translateY(-4px); box-shadow:0 20px 38px #0a255914; }
- .reference-page :is(.u,.doc,.stepcard,.programme-result,.institution-card,.destination-card,.campus-photo,.advantage-story,.map-institution-card,.travel-card) { transition:translate var(--motion-fast),box-shadow var(--motion-fast),border-color var(--motion-fast); }
- .reference-page :is(.u,.doc,.stepcard,.programme-result,.institution-card,.destination-card,.campus-photo,.advantage-story,.map-institution-card,.travel-card):hover { translate:0 -6px; }
 }
-@keyframes premium-image-in { from { opacity:.5; transform:scale(1.045); } to { opacity:1; transform:none; } }
 @keyframes premium-text-in { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:none; } }
 @media(min-width:1441px) { .premium-home-copy h1 { font-size:84px; } }
 @media(max-width:1080px) {
@@ -213,7 +179,6 @@ footer a:hover { color:#f0d878; text-decoration:underline; text-underline-offset
  .document-readiness-grid { gap:36px; }
  .premium-home-copy { gap:40px; }
  .premium-home-copy h1 { font-size:clamp(40px,5vw,68px); }
- .institution-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
  .shared-header .brand img { height:44px; }
  .shared-header #menu a,.shared-header .institution-trigger { font-size:1rem; }
 }
@@ -228,18 +193,16 @@ footer a:hover { color:#f0d878; text-decoration:underline; text-underline-offset
  .premium-home-copy { grid-template-columns:1fr; padding-bottom:80px; gap:30px; }
  .reference-page .premium-home-hero { min-height:880px; height:auto; padding-top:250px; }
  .premium-home-hero .hero-media { height:100%; min-height:0; }
- .premium-home-hero .hero-media > img { object-position:58% center; }
  .premium-home-hero .hero-outline { top:145px; font-size:13vw; }
  .premium-home-aside { max-width:600px; padding-top:20px; }
  .premium-home-copy h1 { font-size:clamp(42px,7vw,64px); }
  .premium-home-aside p { margin-bottom:20px; }
- .document-readiness-grid { grid-template-columns:1fr; gap:32px; }
+ .document-readiness-grid { grid-template-columns:minmax(0,1fr); gap:32px; }
  .document-introduction figure { height:320px; }
  .advantage-feature { min-height:480px; }
  .reference-page .advantage-story,.reference-page .advantage-story:first-child,.reference-page .advantage-story:last-child { padding:24px; }
  .interior-page .faq-support { position:static; }
  .application-step-list > button { min-height:100px; padding:18px; }
- .institution-image { height:220px; }
  .application-detail-panel > p { min-height:0; }
  .application-step-name > span { font-size:var(--text-h4); }
  .reference-page .title h2,.interior-page .interior-heading h2 { font-size:var(--text-h2); }
@@ -271,9 +234,6 @@ footer a:hover { color:#f0d878; text-decoration:underline; text-underline-offset
  .document-items strong { font-size:1rem; }
  .document-progress-heading { flex-wrap:wrap; }
  .document-introduction figure { height:280px; }
- .institution-grid { grid-template-columns:1fr; }
- .institution-card-body { padding:24px; }
- .institution-actions { flex-direction:row; }
  .reference-page .college-accordion > summary { padding:22px 18px; }
  .reference-page .college-accordion summary strong { font-size:1.25rem; }
  .reference-page .department-accordion summary strong { font-size:1.0625rem; }
@@ -292,7 +252,6 @@ footer a:hover { color:#f0d878; text-decoration:underline; text-underline-offset
  .application-detail-panel > p { font-size:1rem; }
  .application-action { font-size:var(--text-small); }
  .reference-page .map-institution-card { padding:16px; }
- .reference-page .map-institution-card > img { width:55px; height:76px; }
  .reference-page .map-institution-actions { gap:6px; }
  .reference-page .map-institution-actions .btn.sm { padding:10px 12px; }
  .reference-page .bento { gap:18px; }
@@ -301,8 +260,8 @@ footer a:hover { color:#f0d878; text-decoration:underline; text-underline-offset
  .shared-header .brand img { height:42px; }
 }
 @media(prefers-reduced-motion:reduce) {
- .hero-media > img,.interior-hero-copy > *, .premium-home-copy > div { animation:none !important; transform:none; }
- .text-link::after,.institution-card,.advantage-story { transition:none; }
+ .interior-hero-copy > *,.premium-home-copy > div { animation:none !important; transform:none; }
+ .text-link::after,.advantage-story { transition:none; }
 }
 
 .hero.premium-home-hero .hero-outline { writing-mode:horizontal-tb; top:18%; right:auto; opacity:.45; }
@@ -323,8 +282,6 @@ footer a:hover { color:#f0d878; text-decoration:underline; text-underline-offset
 
 .travel-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; }
 .travel-card { position:relative; overflow:hidden; padding:30px; border:1px solid var(--line); border-radius:24px; background:#fff; box-shadow:var(--shadow-soft); }
-.travel-art { width:96px; height:72px; margin-bottom:24px; }
-.travel-index { position:absolute; right:24px; top:24px; color:#826702; font-size:var(--text-caption); letter-spacing:.12em; }
 .travel-card h3 { margin-bottom:14px; }
 .travel-card p { color:var(--muted); margin-bottom:24px; }
 .travel-map-link { display:inline-flex; align-items:center; gap:10px; min-height:44px; color:var(--navy); font-size:var(--text-small); font-weight:600; }

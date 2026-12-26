@@ -1,5 +1,6 @@
 export const pageRoutes = [
   { path: '/', title: 'Home', documentTitle: 'SRM IST Trichy Admissions' },
+  { path: '/programmes', title: 'Programmes' },
   { path: '/national', title: 'National Admissions' },
   { path: '/international', title: 'International Admissions' },
   { path: '/trichy', title: 'Tiruchirappalli Institutions', initialLocation: 'trichy' },
@@ -7,6 +8,7 @@ export const pageRoutes = [
 ];
 
 export const legacyRoutes = {
+  '/programmes.html': '/programmes',
   '/index.html': '/', '/national.html': '/national', '/international.html': '/international',
   '/trichy.html': '/trichy', '/chennai.html': '/chennai',
 };

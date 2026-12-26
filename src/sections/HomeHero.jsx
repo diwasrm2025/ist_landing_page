@@ -2,14 +2,13 @@
 import HeroMedia from '../components/HeroMedia.jsx';
 import { descendants, first, textContent } from '../utils/referenceContent.js';
 import { heroWords } from '../data/heroWords.js';
-import catalogue from '../data/istCatalogue.json';
 import { site } from '../data/site.js';
 
 export default function HomeHero({ node }) {
   const photo = first(node, 'img');
   const pill = descendants(node, n => n.attrs.class === 'pill')[0];
-  const courseCount = catalogue.programmes.length;
-  const facultyCount = catalogue.faculties.length;
+  const courseCount = __IST_COURSES__;
+  const facultyCount = __IST_FACULTIES__;
   return <section className="hero premium-home-hero hero-layout--cinematic" aria-labelledby="home-title" data-hero-layout="cinematic">
     <HeroMedia className="shot" image={photo.attrs.src} alt={photo.attrs.alt} word={heroWords.home} />
     <div className="wrap premium-home-copy">

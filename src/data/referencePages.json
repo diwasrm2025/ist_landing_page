@@ -16,7 +16,7 @@
             {
               "tag": "img",
               "attrs": {
-                "src": "img/banner.jpg",
+                "src": "img/shared/students/banner.jpg",
                 "alt": "SRM IST students working together around a laptop",
                 "width": "1800",
                 "height": "1197",
@@ -2264,14 +2264,14 @@
                       "tag": "h3",
                       "attrs": {},
                       "children": [
-                        "Campus Life"
+                        "Campus Institutions"
                       ]
                     },
                     {
                       "tag": "p",
                       "attrs": {},
                       "children": [
-                        "Library, hostel, sports, cafeteria and transport facilities."
+                        "Explore institutions in Tiruchirappalli and Chennai."
                       ]
                     }
                   ]
@@ -2598,7 +2598,7 @@
         {
           "tag": "img",
           "attrs": {
-            "src": "img/banner.jpg",
+            "src": "img/shared/students/banner.jpg",
             "alt": "",
             "width": "1800",
             "height": "1197"
@@ -6577,7 +6577,7 @@
         {
           "tag": "img",
           "attrs": {
-            "src": "img/banner.jpg",
+            "src": "img/shared/students/banner.jpg",
             "alt": "",
             "width": "1800",
             "height": "1197"
@@ -10890,7 +10890,7 @@
         {
           "tag": "img",
           "attrs": {
-            "src": "img/banner.jpg",
+            "src": "img/shared/students/banner.jpg",
             "alt": "",
             "width": "1800",
             "height": "1197"
@@ -11089,7 +11089,7 @@
                       "attrs": {
                         "class": "art",
                         "src": "img/art/campus-life.svg",
-                        "alt": "Illustration for Campus life",
+                        "alt": "Illustration for arts, science and hospitality",
                         "loading": "lazy",
                         "width": "640",
                         "height": "400"
@@ -11104,7 +11104,7 @@
                           "tag": "h3",
                           "attrs": {},
                           "children": [
-                            "Campus life"
+                            "Arts, science and hospitality"
                           ]
                         },
                         {
@@ -12778,7 +12778,7 @@
                                 {
                                   "tag": "img",
                                   "attrs": {
-                                    "src": "img/building/SRMIST - Institute of Hotel Management.jpg",
+                                    "src": "img/building/SRMIST - Institute of Hotel Management.JPG",
                                     "alt": "",
                                     "width": "353",
                                     "height": "104"
@@ -13196,7 +13196,7 @@
         {
           "tag": "img",
           "attrs": {
-            "src": "img/banner.jpg",
+            "src": "img/shared/students/banner.jpg",
             "alt": "",
             "width": "1800",
             "height": "1197"
@@ -15084,7 +15084,7 @@
                                 {
                                   "tag": "img",
                                   "attrs": {
-                                    "src": "img/building/SRMIST - Institute of Hotel Management.jpg",
+                                    "src": "img/building/SRMIST - Institute of Hotel Management.JPG",
                                     "alt": "",
                                     "width": "353",
                                     "height": "104"

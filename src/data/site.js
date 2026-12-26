@@ -9,13 +9,6 @@ export const site = {
   address: 'SRM Nagar, Trichy – Chennai Highway, Near Samayapuram, Tiruchirappalli – 621105, Tamil Nadu',
 };
 
-export const primaryLinks = [
-  { label: 'Admission', to: '/#process' },
-  { label: 'National', to: '/national' },
-  { label: 'International', to: '/international' },
-  { label: 'Campuses', to: '/#campuses' },
-];
-
 export const institutionLinks = [
   { label: 'Trichy institutions', to: '/trichy' },
   { label: 'Chennai institutions', to: '/chennai' },
@@ -30,6 +23,7 @@ export const footerGroups = [
     { label: 'Campus map', to: '/#campuses' },
   ] },
   { title: 'Admissions', links: [
+    { label: 'Programmes', to: '/programmes' },
     { label: 'National admissions', to: '/national' },
     { label: 'International admissions', to: '/international' },
     { label: 'Apply online', to: site.portal },

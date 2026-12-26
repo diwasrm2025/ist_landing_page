@@ -1,38 +1,26 @@
 ﻿/* Shared layout and motion from handheld screens to large presentation displays. */
 :root { --content-width:1180px; --map-panel-height:clamp(740px,52vw,900px); }
 .reference-page .wrap,.interior-page .wrap,.interior-closing .wrap { width:min(var(--content-width),100% - 48px); }
-:is(#map,#campuses) .map-stage { position:relative; display:block; height:var(--map-panel-height); }
-:is(#map,#campuses) .map-stage > .zoom { position:absolute; z-index:4; top:16px; left:16px; }
-:is(#map,#campuses) .map-stage > svg { display:block; width:100%; height:100%; min-height:0; margin:0; }
-:is(#map,#campuses) .map-institutions { height:var(--map-panel-height); }
 :is(#map,#campuses) .map-institution-list { scroll-padding:12px; }
 /* Concise programme rows: title and actions, with academic information in details. */
 .reference-page .department-courses .programme-result { display:flex; flex-direction:column; gap:18px; }
 .reference-page .department-courses .programme-result h3 { margin:0; }
 .reference-page .department-courses .course-row-actions { margin-top:auto; }
 /* One directory composition for Chennai and Trichy. */
-.advantage--directory .advantage-composition { display:grid; grid-template-columns:1.15fr 1fr; gap:40px; }
-.advantage--directory .advantage-feature { min-height:560px; border-radius:120px 120px 24px 24px; }
-.advantage--directory .advantage-stories { display:flex; flex-direction:column; gap:18px; padding-top:20px; }
-.reference-page .advantage--directory .advantage-story { display:flex; align-items:center; padding:24px; color:var(--ink); background:#fff; border:1px solid var(--line); min-height:0; }
-.advantage--directory .advantage-card-image { position:static; display:block; flex:none; width:100px; height:110px; border-radius:14px; object-fit:cover; }
-.advantage--directory .advantage-story p { color:var(--muted); font-size:var(--text-body); }
-.advantage--directory .advantage-number { display:none; }
 /* Gallery is driven by all institution records for the requested city. */
-.campus-institution-slide { display:flex; flex-direction:column; height:100%; border:1px solid var(--line); border-radius:22px; overflow:hidden; background:#fff; }
-.campus-institution-slide .campus-photo { border-radius:0; }
-.campus-institution-slide .campus-photo > div { padding:65px 24px 24px; background:linear-gradient(transparent,#061737ed 45%); }
-.reference-page .campus-institution-slide h3 { font-size:var(--text-h3); line-height:1.3; }
-.campus-gallery-actions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; padding:18px; margin-top:auto; }
-.campus-gallery-actions .btn { width:100%; min-width:0; padding:13px 14px; }
-.campus-institution-slide + .text-link { margin-top:24px; }
 /* Real transport symbols and readable source-based travel guidance. */
 .travel-section .travel-grid { gap:24px; align-items:stretch; }
-.travel-section .travel-card { display:flex; flex-direction:column; padding:32px; border-radius:22px; border:1px solid var(--line); background:#fff; }
-.travel-card-top { display:flex; align-items:center; justify-content:space-between; gap:20px; margin-bottom:26px; }
+.travel-section .travel-card { display:flex; flex-direction:column; overflow:hidden; --travel-space:26px; padding:0 var(--travel-space) var(--travel-space); border-radius:22px; border:1px solid var(--line); background:#fff; }
+.travel-photo { position:relative; margin:0 calc(-1 * var(--travel-space)); height:210px; overflow:hidden; }
+.travel-photo img { width:100%; height:100%; object-fit:cover; }
+@media(hover:hover) and (prefers-reduced-motion:no-preference) {
+  .travel-photo img { transition:scale .5s var(--ease); }
+  .travel-card:hover img { scale:1.06; }
+}
+.travel-card-top { position:relative; margin-top:-22px; display:flex; align-items:center; justify-content:space-between; gap:20px; margin-bottom:26px; }
 .travel-icon { display:grid; place-items:center; width:64px; height:64px; border-radius:18px; color:var(--navy); background:#eef3fc; border:1px solid #dce5f5; }
 .travel-icon svg { width:34px; height:34px; }
-.travel-number { font:600 26px/1 var(--font-heading); color:#9ca9c0; }
+.travel-number { align-self:end; font:600 26px/1 var(--font-heading); color:#9ca9c0; }
 .travel-section .travel-card h3 { margin:0 0 16px; }
 .travel-section .travel-card p { font-size:var(--text-body); line-height:1.75; color:var(--muted); margin-bottom:26px; }
 .travel-section .travel-map-link { width:100%; margin-top:auto; padding-top:20px; border-top:1px solid var(--line); justify-content:space-between; }
@@ -45,13 +33,11 @@
 .reference-page .course-information > p { font-size:var(--text-body); }
 @media(prefers-reduced-motion:no-preference) {
  .js [data-reveal] { transition-duration:700ms; transition-delay:calc(var(--i,0)*80ms); }
- .campus-photo img { transition:scale .75s var(--ease); }
  .travel-map-link .interior-arrow { transition:translate .25s; }
  .travel-map-link:hover .interior-arrow { translate:3px -3px; }
 }
-html[data-page-visibility=hidden] :is(.track,.hero-single-photo img,.application-auto-bar > i) { animation-play-state:paused!important; }
+html[data-page-visibility=hidden] :is(.track,.hero-single-photo img) { animation-play-state:paused!important; }
 @media(hover:none),(pointer:coarse) {
- .reference-page :is(.u,.doc,.stepcard,.programme-result,.institution-card,.destination-card,.campus-photo,.advantage-story,.map-institution-card,.travel-card,.home-benefit-card,.experience-card):hover { translate:none; }
  .btn:hover .i { transform:none; }
 }
 @media(min-width:1920px) {
@@ -63,41 +49,24 @@ html[data-page-visibility=hidden] :is(.track,.hero-single-photo img,.application
  .reference-page .premium-home-hero { max-height:1100px; }
  .reference-page .interior-heading { max-width:1000px; }
  .interior-page .interior-heading-copy { max-width:850px; }
- .institution-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } 
- .campus-swiper .campus-photo { height:460px; }
- .advantage--directory .advantage-feature { min-height:650px; }
 }
 @media(min-width:2560px) {
  :root { --content-width:1880px; }
  .shared-header .bar { width:min(1880px,100%); }
- .institution-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }
  .hero-layout--standard .interior-hero-grid { gap:88px; }
  .reference-page section { padding-block:130px; }
 }
-@media(max-width:1080px) { .advantage--directory .advantage-composition { gap:28px; } .reference-page .advantage--directory .advantage-story { padding:20px; } }
 @media(max-width:860px) {
- .advantage--directory .advantage-composition { grid-template-columns:1fr; }
- .advantage--directory .advantage-feature { min-height:430px; border-radius:70px 70px 24px 24px; }
- .advantage--directory .advantage-stories { padding-top:0; }
- :is(#map,#campuses) .map-stage { height:560px; }
- :is(#map,#campuses) .map-institutions { height:740px; }
  .reference-page .wrap,.interior-page .wrap,.interior-closing .wrap { width:calc(100% - 40px); }
 }
 @media(max-width:560px) {
  .reference-page .wrap,.interior-page .wrap,.interior-closing .wrap { width:calc(100% - 32px); }
- :is(#map,#campuses) .map-stage { height:480px; }
- :is(#map,#campuses) .map-institutions { height:690px; }
- .travel-section .travel-card { padding:26px; }
- .advantage--directory .advantage-card-image { width:76px; height:90px; }
- .reference-page .advantage--directory .advantage-story { padding:20px; gap:16px; }
- .campus-gallery-actions { gap:10px; padding:14px; }
- .campus-gallery-actions .btn { padding:12px 10px; font-size:var(--text-caption); }
- .gallery-controls { align-items:center; gap:16px; }
+ .travel-section .travel-card { --travel-space:20px; }
 }
 @media(prefers-reduced-motion:reduce) {
  html { scroll-behavior:auto; }
  .institution-strip .track { animation:none!important; }
- .reference-page :is([data-reveal],.campus-photo img,.travel-map-link .interior-arrow) { transition:none; }
+ .reference-page :is([data-reveal],.travel-map-link .interior-arrow) { transition:none; }
 }
 /* Override the older inner-page map SVG height as well as the Home map. */
 .reference-page :is(#campuses,#map) .india { grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:40px; align-items:stretch; }
@@ -115,7 +84,40 @@ html[data-page-visibility=hidden] :is(.track,.hero-single-photo img,.application
  .reference-page :is(#campuses,#map) .india .map-institutions { height:690px; }
 }
 /* Reset the old direct-slide flex basis now that each slide is an article. */
-.campus-swiper .swiper-slide { display:flex; }
-.campus-institution-slide { height:auto; width:100%; flex:1; }
-.campus-institution-slide .campus-photo { flex:none; height:clamp(330px,26vw,460px); }
-.campus-institution-slide .campus-gallery-actions { margin-top:0; }
+
+/* Card transforms stay independent of reveal and swipe positioning. */
+.reference-page :is(a,button,summary,input,select):focus-visible {
+  outline:3px solid #2876cc;
+  outline-offset:3px;
+}
+@media (hover:hover) and (pointer:fine) {
+  .document-items label:hover,.faq summary:hover,.application-step-list button:hover {
+    box-shadow:inset 4px 0 #e3ad31;
+  }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .document-items label,.faq summary { transition:background-color .22s,box-shadow .22s; }
+  .document-items label.is-ready .document-item-icon { animation:check-ready .35s var(--ease); }
+  .editorial-dialog[open],.faq details[open] > :not(summary) { animation:open-content .28s var(--ease); }
+  .reference-page .btn:active { scale:.97; }
+  @media (hover:hover) and (pointer:fine) {
+    :is(.home-benefit-icon,.application-step-number) {
+      transition:scale .25s var(--ease),background-color .25s,color .25s;
+    }
+    .home-benefit-card:hover .home-benefit-icon,.application-step-list button:hover .application-step-number { scale:1.09; }
+    .hero-single-photo img,.document-introduction figure img,.application-photo-banner img {
+      transition:scale 1s var(--ease);
+    }
+    :is(.hero-single-photo,.document-introduction figure,.application-photo-banner):hover img { scale:1.035; }
+  }
+  @supports (animation-timeline:view()) {
+    .reference-page :is(.interior-heading,.document-checklist,.application-journey,.faq-layout,.field-panel,.college-accordion,.school-feature) {
+      animation:section-entry linear both;
+      animation-timeline:view();
+      animation-range:entry 0% entry 25%;
+    }
+  }
+}
+@keyframes section-entry { from { opacity:.65; translate:0 18px; } to { opacity:1; translate:0 0; } }
+@keyframes open-content { from { opacity:0; translate:0 8px; } }
+@keyframes check-ready { 50% { scale:1.18; } }

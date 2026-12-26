@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import directory from '../src/data/institutions.json' with {type:'json'};
 import pages from '../src/data/referencePages.json' with {type:'json'};
-import {institutionsFromSection} from '../src/utils/referenceContent.js';
+import {institutionsFromSection} from './referenceFixtures.mjs';
 import {institutions,institutionLocations,institutionsForCity,applicationLink} from '../src/utils/institutions.js';
 
 test('common institution JSON preserves source entries, locations and asset metadata',()=>{

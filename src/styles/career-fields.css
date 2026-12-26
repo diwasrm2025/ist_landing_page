@@ -1,0 +1,35 @@
+.career-fields .editorial-tabs { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; border:0; padding:0; }
+.career-fields .editorial-tabs button { justify-content:space-between; border-radius:16px; font-size:var(--text-body); padding:16px 20px; }
+.career-fields .editorial-tabs button span { display:grid; place-items:center; background:#e7eef9; color:var(--ink); width:32px; height:32px; border-radius:50%; opacity:1; }
+.career-fields .editorial-tabs [aria-selected=true] span { background:#ffda67; }
+.field-panel { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); border-radius:26px; overflow:hidden; background:#eef3fa; }
+.field-panel figure { position:relative; min-height:380px; overflow:hidden; margin:0; background:var(--ink); }
+.field-panel figure img { position:absolute; width:100%; height:100%; object-fit:cover; inset:0; }
+.field-panel figcaption { position:absolute; inset:auto 0 0; padding:90px 30px 30px; background:linear-gradient(transparent,#041632f5); font:600 var(--text-h3)/1.2 var(--font-heading); color:white; }
+.field-options { display:grid; align-content:center; gap:20px; padding:clamp(20px,3vw,44px); }
+.field-options p { color:var(--ink); font:600 var(--text-h4)/1.35 var(--font-heading); }
+.field-options [role=group] { display:grid; gap:10px; }
+.field-options button { display:flex; align-items:center; gap:14px; padding:14px; border:1px solid transparent; background:white; border-radius:15px; text-align:left; color:var(--ink); font:600 var(--text-small)/1.4 var(--font-body); cursor:pointer; }
+.field-options button img { object-fit:contain; flex:none; }
+.field-options button svg { flex:none; margin-left:auto; }
+.field-options button:hover { border-color:#89a5cf; }
+.field-options button[aria-pressed=true] { border-color:var(--navy); box-shadow:inset 4px 0 var(--navy); }
+.field-options .btn { justify-self:start; }
+@media(prefers-reduced-motion:no-preference) {
+  .field-panel figure img { animation:field-preview .42s var(--ease); }
+  .field-options button { transition:border-color .2s,box-shadow .2s; }
+  @keyframes field-preview { from { opacity:.55; scale:1.045; } }
+}
+@media(max-width:860px) {
+  .field-panel { grid-template-columns:minmax(0,1fr); }
+  .field-panel figure { min-height:clamp(215px,48vw,360px); }
+}
+@media(max-width:560px) {
+  .career-fields .editorial-tabs { grid-template-columns:1fr; gap:6px; }
+  .career-fields .editorial-tabs button { padding:9px 14px; }
+  .field-panel figcaption { font-size:18px; padding:60px 18px 18px; }
+  .field-options { padding:16px; }
+  .field-options button { gap:9px; padding:12px; overflow-wrap:anywhere; }
+  .field-options button img { width:32px; height:32px; }
+  .field-options .btn { width:100%; font-size:14px; padding-inline:8px; }
+}
