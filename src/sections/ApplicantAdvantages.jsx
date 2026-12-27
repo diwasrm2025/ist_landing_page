@@ -10,7 +10,7 @@ export default function ApplicantAdvantages({ node, international }) {
     : [['/programmes', 'Explore programmes'], ['/programmes', 'Find a course'], ['/trichy#campus-institutions', 'Explore campus institutions']];
   const picture = international
     ? ['img/international/advantages/rockfort.jpg', 'Tiruchirappalli city and Rockfort']
-    : ['img/building/College-Photo-for-Governing-Council-2-1024x680-1.webp', 'SRM Trichy Arts and Science College'];
+    : ['img/building/SRM Institute of Science and Technology - Tiruchirappalli.jpeg', 'SRM Institute of Science and Technology - Tiruchirappalli'];
 
   return <section id="advantages" className={'applicant-advantages advantage--' + (international ? 'international' : 'national')}>
     <div className="wrap">
